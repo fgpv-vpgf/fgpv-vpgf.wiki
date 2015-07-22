@@ -16,4 +16,4 @@ __TOC__
     [ Developed openly by the GoC community on GitHub]
 
 ==Key resources==
-* [[Terms and conditions|License_en]] | [[Conditions régissant l'utilisation|License_fr]]
+* [[License_en|Terms and conditions]] | [[License_fr|Conditions régissant l'utilisation]]
