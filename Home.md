@@ -13,7 +13,7 @@
     [ Multilingual]
 
 * Open source software
-    Free to use for commercial and non-commercial purposes (MIT license - [ Terms and conditions])
+    Free to use for commercial and non-commercial purposes (MIT license - [[Terms and conditions|License_en]] | [[Conditions régissant l'utilisation|License_fr]])
     
     [ Developed openly by the GoC community on GitHub]
 
