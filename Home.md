@@ -1,8 +1,8 @@
 ## Welcome to the fgpv-vpgf wiki!
 
 ## TOC
-1. [What is the Federal Geospatial Plaform Viewer](What is the Federal Geospatial Plaform Viewer?)
-2. [Key resources](Key resources)
+1. [What is the Federal Geospatial Plaform Viewer](#what-is-the-federal-geospatial-plaform-viewer)
+2. [Key resources](#key-resources)
 
 ### What is the Federal Geospatial Plaform Viewer?
 * Collaborative open source project led by the Government of Canada
