@@ -50,4 +50,62 @@ At the FGPV-VPGF team, the work is mainly done the GIT command line.
 * ConEmu (a nicer console with proper copy/paste, tabs) http://conemu.github.io/
 * Atom, VSCode
 * Greenshot (screenshot tool with auto upload option)
+##5. Your own fork
+###5.1.	Creating your own fork
+From [https://github.com/fgpv-vpgf/fgpv-vpgf](https://github.com/fgpv-vpgf/fgpv-vpgf), click the ‘Fork’ button.
 
+A new project is created: 
+`https://github.com/<yourGitAccount>/fgpv-vpgf`.
+###5.2.	Some GIT vocabulary
+* Upstream `https://github.com/fgpv-vpgf/fgpv-vpgf`
+* Local `c:\fgpv-vpfg`  (or where you downloaded the project)
+* Origin `https://github.com/<yourGitAccount>/fgpv-vpgf`
+
+###5.3.	Complete your GIT environment
+```
+git config --global user.name ""
+git config --global user.email youremail@example.com
+
+git config --global alias.co checkout
+git config --global alias.ci commit
+git config --global alias.cl clone
+git config --global alias.br branch
+git config --global alias.ba "branch -a"
+git config --global alias.st status
+git config --global alias.mt mergetool
+git config --global alias.hist "log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short"
+
+git cl https://github.com/<yourGitAccount>/fgpv-vpgf.git fgpv
+cd fgpv
+git remote add upstream https://github.com/fgpv-vpgf/fgpv-vpgf
+git co develop
+git br –vv
+```
+**Notes:**
+
+git co develop: This should automatically link to origin/develop
+
+git br –vv: This should show all local branches and which upstreams, if any, they are connected to
+
+###5.4.	Checkin your work
+*Note: your git environment should be checked by Aly*
+
+UPSTREAM -> LOCAL: (to refresh your local copy)
+```
+git fetch upstream
+git checkout
+git rebase upstream/develop
+```
+LOCAL -> ORIGIN (to update your fork and eventually make a pull request)
+```
+git push origin
+```
+Reread section 1.1 to understand how your work will eventually go into the main project.
+##6.To run your local project
+From your local project folder:
+```
+gulp serve
+```
+See the page:
+
+[http://localhost:6001/build/index-one.html](http://localhost:6001/build/index-one.html)
