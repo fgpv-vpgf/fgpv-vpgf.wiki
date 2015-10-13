@@ -2,6 +2,7 @@
 This document presents some notes about how to work with GIT and FGPV-VPGF.
 ### 1.1.	Branching strategy
 First, read this page [https://github.com/fgpv-vpgf/fgpv-vpgf/wiki/Branching-Strategy](https://github.com/fgpv-vpgf/fgpv-vpgf/wiki/Branching-Strategy), particularly, the « Fork and Pull » paragraph.
+
 In summary, FGPV-VPGF project has 2 branches:
 * Main branch
 * Develop branch
@@ -45,11 +46,12 @@ There is also GITHUB desktop software.
 ###4.2. GIT command line
 You already have installed it at step 3.1.
 
-At the FGPV-VPGF team, the work is mainly done the GIT command line.
+At the FGPV-VPGF team, the work is mainly done with the GIT command line.
 ###4.3.	Useful tools
 * ConEmu (a nicer console with proper copy/paste, tabs) http://conemu.github.io/
 * Atom, VSCode
 * Greenshot (screenshot tool with auto upload option)
+
 ##5. Your own fork
 ###5.1.	Creating your own fork
 From [https://github.com/fgpv-vpgf/fgpv-vpgf](https://github.com/fgpv-vpgf/fgpv-vpgf), click the ‘Fork’ button.
