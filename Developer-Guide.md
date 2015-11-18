@@ -4,6 +4,6 @@ API Doc Site
 
 Project Architecture
 * Geo Tier
-* Globals
+* [[Globals|Globals Architecture]]
 
 [geoApi Developer Guide](https://github.com/fgpv-vpgf/geoApi/wiki/Developer-Guide)
