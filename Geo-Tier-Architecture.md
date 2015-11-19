@@ -1,0 +1,50 @@
+_to be vetted by the group_
+
+The Geo tier is part of an individual angular map application.  It manages the state of things related to the map, and contains map related functions that are app specific (i.e. stuff that should not be in geoApi).
+
+# State-things 
+
+**Layer Registry** - this is an object contains pointers to the layer objects that are in the map.  The pointers are indexed by layerId.  This should be treated as the official source for layer objects.  Note that this is one of the instances where we permit things specific to a mapping API (the layers) to exist outside of the geoApi library.
+
+**Layer Order** - this is an array of layerId strings. The order of the array matches the order of layers as they appear in the map stack.  Index 0 is the first layer above the basemap.  This should be treated as the official source for layer order.  **TODO** note about pre-coding or backward compatibility for when ESRI API 4 supports mixing vector and raster layers.
+
+**Legend Structure** - this is a structure that captures how the legend will appear in the app.  It contains things like order, nesting levels, layerIds, and state values for properties like visibility and transparency.  
+
+When using a custom legend (i.e. something specific supplied by the config), this structure will be built once and then remains static except for changes to state variables.  Layer re-ordering is not supported for custom legends.  When using a default legend (i.e. nothing is supplied, the application generates a legend from service information), the structure is generated at load time and re-generated every time a layer re-order occurs.  Regeneration is easier than writing code to synchronize the ojbect with a re-order event.
+
+
+Sample structure (to be vetted!!  also should be compared to what is in the config spec -- they should align as closely as possible)
+```
+[
+    {
+		type: "leaf",
+	    layerId: "lyr1",
+		visible: true,
+		alpha: 0.8
+	},
+	{
+		type: "group",
+		group: [
+			{
+				type: "leaf",
+				layerId: "lyr3",
+				visible: true,
+				alpha: 1
+			},
+			{
+				type: "leaf",
+				layerId: "lyrMystery",
+				visible: false,
+				alpha: 0.5
+			}			
+		]
+	}
+]
+```
+
+**Attribute Data** - storage of attribute data that has been downloaded or transformed.  Would also track any paging information for large sets when that gets implemented.  Another possibility is that this gets added to the Layer Registry as additional data.
+
+
+# Functiony-things
+
+A function to generate the legend structure object.  Input would likely be a config object, and the Layer Order state object.
