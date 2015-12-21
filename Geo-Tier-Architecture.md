@@ -6,7 +6,7 @@ The Geo tier is part of an individual angular map application.  It manages the s
 
 **Layer Registry** - this is an object contains pointers to the layer objects that are in the map.  The pointers are indexed by layerId.  This should be treated as the official source for layer objects.  Note that this is one of the instances where we permit things specific to a mapping API (the layers) to exist outside of the geoApi library.
 
-**Layer Order** - this is an array of layerId strings. The order of the array matches the order of layers as they appear in the map stack.  Index 0 is the first layer above the basemap.  This should be treated as the official source for layer order.  **TODO** note about pre-coding or backward compatibility for when ESRI API 4 supports mixing vector and raster layers.
+**Layer Order** - this is an array of layerId strings. The order of the array matches the order of layers as they appear in the map stack.  Index 0 is the first layer above the basemap.  This should be treated as the official source for layer order.  Note that ESRI API 4 will permit mixing of image and vector layers.  We will not be adopting this for the initial release of fgpv viewer.  However, by using one array instead of two arrays, we will be better positioned to change.
 
 **Legend Structure** - this is a structure that captures how the legend will appear in the app.  It contains things like order, nesting levels, layerIds, and state values for properties like visibility and transparency.  
 
