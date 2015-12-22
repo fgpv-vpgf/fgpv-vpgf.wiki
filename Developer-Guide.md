@@ -7,3 +7,5 @@ Project Architecture
 * [[Globals|Globals Architecture]]
 
 [geoApi Developer Guide](https://github.com/fgpv-vpgf/geoApi/wiki/Developer-Guide)
+
+[Config File Specification](http://160.106.65.239/redmine/issues/1277)
