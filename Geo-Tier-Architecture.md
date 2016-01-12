@@ -10,12 +10,13 @@ This is an object contains pointers to the layer information objects (see below)
 
 ## Layer Information Objects
 
-These objects house core information about a layer.  For now, they consist of the [API layer object](https://developers.arcgis.com/javascript/jsapi/layer-amd.html), and if applicable, the [attribute data bundle](https://github.com/fgpv-vpgf/geoApi/wiki/Attribute-Loader-Architecture#attribute-data-structure) for that layer.  The structure can be expanded to house more information as required.  Alternate field names may be proposed.
+These objects house core information about a layer.  For now, they consist of the [API layer object](https://developers.arcgis.com/javascript/jsapi/layer-amd.html), and if applicable, the [attribute data bundle](https://github.com/fgpv-vpgf/geoApi/wiki/Attribute-Loader-Architecture#attribute-data-structure) for that layer.  It also contains the config object specific for the layer.  The structure can be expanded to house more information as required.  Alternate field names may be proposed.
 
 ```
 {
     layer: {ESRI API Layer Object},
-    attribs: {Attribute Data Object}
+    attribs: {Attribute Data Object},
+    config: {Layer Config Object}
 }
 ```
 
