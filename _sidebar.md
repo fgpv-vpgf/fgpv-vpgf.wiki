@@ -4,6 +4,7 @@ Git / Contributing Pages
 * [[Branching Strategy]]
 * [[Framework and libraries]]
 * [[FGPV-VPGF and GIT]]
+* [[Rebase Workflow]]
 
 Developer Guide
 * [API Doc Site](https://fgpv-vpgf.github.io/#/)
