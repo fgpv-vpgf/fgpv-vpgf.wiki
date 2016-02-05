@@ -1,7 +1,17 @@
 ### Navigation
 
+Git / Contributing Pages
 * [[Branching Strategy]]
 * [[Framework and libraries]]
 * [[FGPV-VPGF and GIT]]
-* [[Developer Guide]]
+
+Developer Guide
+* [API Doc Site](https://fgpv-vpgf.github.io/#/)
+* Project Architecture
+  * [[Geo Tier|Geo Tier Architecture]]
+  * [[Globals|Globals Architecture]]
+* [geoApi Developer Guide](https://github.com/fgpv-vpgf/geoApi/wiki/Developer-Guide)
+* [[Refreshing the geoApi Library]]
+
+Other
 * T & C of Use: [[English license|License_en]] | [[French license|License_fr]]
