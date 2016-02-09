@@ -11,7 +11,7 @@ Developer Guide
 * Project Architecture
   * [[Geo Tier|Geo Tier Architecture]]
   * [[Globals|Globals Architecture]]
-  * [[Attrs|Custom Attributes]]
+  * [[Custom Attributes]]
 * [geoApi Developer Guide](https://github.com/fgpv-vpgf/geoApi/wiki/Developer-Guide)
 * [[Refreshing the geoApi Library]]
 
