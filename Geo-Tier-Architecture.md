@@ -20,6 +20,8 @@ These objects house core information about a layer.  For now, they consist of th
 }
 ```
 
+If the `attribs` property is not present, that indicates that the attribute situation has not yet been resolved; attributes are still downloading, or the system is still processing to determine if the layer has attributes.  If the property is an empty object, it indicates the layer has no attribute values available.
+
 ## Layer Order 
 
 This is an array of layerId strings. The order of the array matches the order of layers as they appear in the map stack.  Index 0 is the first layer above the basemap.  This should be treated as the official source for layer order.  Note that ESRI API 4 will permit mixing of image and vector layers.  We will not be adopting this for the initial release of fgpv viewer.  However, by using one array instead of two arrays, we will be better positioned to change.
