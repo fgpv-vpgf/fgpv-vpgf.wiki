@@ -1,4 +1,4 @@
-The following attributes are defined on the map object.
+The following attributes are defined on the application's DOM node (e.g. `<div class="fgpv" th-config="myConfig.json"></div>`).
 
 **langs** an array of strings containing two letter language codes which are available for configuration
 
@@ -10,3 +10,5 @@ The following attributes are defined on the map object.
 **service-endpoint** a URL pointing to an RCS instance
 
 **keys** an array of string representing keys to be retrieved from the RCS
+
+These will be prefixed with the project's initials once we figure out a name for the project.
