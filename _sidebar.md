@@ -10,6 +10,7 @@ Developer Guide
 * [API Doc Site](https://fgpv-vpgf.github.io/#/)
 * Project Architecture
   * [[Geo Tier|Geo Tier Architecture]]
+    * [[Map Identify]]
   * [[Globals|Globals Architecture]]
   * [[Custom Attributes]]
 * [geoApi Developer Guide](https://github.com/fgpv-vpgf/geoApi/wiki/Developer-Guide)
