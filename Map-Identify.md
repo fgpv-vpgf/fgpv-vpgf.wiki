@@ -12,7 +12,7 @@ Things to consider in the implementation:
 
 # Drill-through Identify
 
-The main trick in achieving this is to determine a full set of features under the mouse (as the click event only gives the top-most). Adding additional hassle is synchronizing the feature and map click events with populating the results pane.  When do you clear the previous click results from the pane? When do you stop the loading animations?
+The main trick in achieving this is to determine a full set of Feature Layer features under the mouse (as the click event only gives the top-most). Adding additional hassle is synchronizing the feature and map click events with populating the results pane.  When do you clear the previous click results from the pane? When do you stop the loading animations?
 
 To get around these obstacles, the click events on feature layers will not be set. When the map click occurs, the following steps take place:
 
