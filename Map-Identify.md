@@ -49,3 +49,7 @@ One of the main advantages of using the click event on a feature layer is that t
 Spatial queries, on the other hand, are not as flexible.  They work on geometries in map co-ordinates, not symbologies.  So when clicking on a point layer, the mouse click is represented as a single point map point, and the point is also a single point (regardless of symbology).  A successful intersection between the two points can be tricky, especially at Canada-wide zoom levels.  The query has a tolerance parameter to help, but this can get messy with oddly shaped point symbols.  Using the star example above, a low tolerance would mean clicks on the star tips would not register.  A high tolerance would mean clicking the gap between to tips would be a successful hit.
 
 The advantage of spatial queries is that they do not care about overlapping features, whereas an SVG shape will block the click event on another shape that is underneath it.
+
+# Hybrid Approach
+
+This is still in the big-fluffy-idea state of design, but it may be possible to have both feature layer clicks work in combination with our Drill-through identify approach, for the sole reason of ensuring that regardless of the drill-through, if a user clicks on a feature it will be selected.  The primary issue with this approach is synchronizing the map click and feature click events, and having the detail panel correctly populate & refresh against those two separate events.
