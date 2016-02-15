@@ -29,4 +29,4 @@ Tagging the geoApi repo will cause Travis to make a new build with that tag.  Go
 In the fgpv viewer, file `bower.json`, update the `dependencies.geoapi` value to refer to the new version number.
 
 ## Refresh Your Local Library
-Run `npm install` to have the latest version of geoApi.  Check that the contents of `lib\geoapi` are updated.
+Run `npm install` on the viewer repo to have the latest version of geoApi pulled from the server.  Check that the contents of `lib\geoapi` are updated.
