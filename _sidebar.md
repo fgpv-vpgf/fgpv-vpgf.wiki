@@ -18,3 +18,4 @@ Developer Guide
 
 Other
 * T & C of Use: [[English license|License_en]] | [[French license|License_fr]]
+* [[PR Rotation]]
