@@ -22,7 +22,7 @@ git push upstream v0.4.0-4
 
 ## Check Build Progress on Travis
 
-Tagging the geoApi repo will cause Travis to make a new build with that tag.  Go to the [Travis website](http://travis.ci.org) and ensure the build has completed before proceeding. 
+Tagging the geoApi repo will cause Travis to make a new build with that tag.  Go to the [Travis website](https://travis-ci.org/fgpv-vpgf/geoApi/builds) and ensure the build has completed before proceeding. 
 
 ## Update fgpv to Consume the New geoApi
 
