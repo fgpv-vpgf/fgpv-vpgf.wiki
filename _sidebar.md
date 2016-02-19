@@ -13,6 +13,7 @@ Developer Guide
     * [[Map Identify]]
   * [[Globals|Globals Architecture]]
   * [[Custom Attributes]]
+  * [[Config Schema]]
 * [geoApi Developer Guide](https://github.com/fgpv-vpgf/geoApi/wiki/Developer-Guide)
 * [[Refreshing the geoApi Library]]
 
