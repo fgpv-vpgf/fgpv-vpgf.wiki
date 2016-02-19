@@ -24,4 +24,49 @@ Example WMS:
 - layer C
   - layer D
 
-`['A', 'B', 'D']` would be valid entry and *layer A* would have a separate legend entry and controls from *layer B*.
+`['A', 'B', 'D']` would be valid entry and *layer A* would have a separate legend entry and controls from *layer B* in `auto` mode.
+
+#### Dynamic Layers
+
+Dynamic layers do not allow for layer groups to contain any layer information of their own and so it does not make sense to track layer groups in isolation.  Having a sublayer selected in a dynamic layer has a different meaning than in WMS layers.
+
+Example Dynamic Map Service:
+- layer 0
+  - 1
+    - 2
+    - 3
+    - 4
+  - 5
+- 6
+
+Entries can selected from different levels (ex: `[1, 6]`) and will imply the inclusion of all sublayers (in the example 2, 3, 4 would be included by 1.  Each layer included will also have the additional properties of `visibility` and `attributes`.  If `attributes` is not set then attributes will not be fetched for the layer nor will the datatable be active for the sublayer.  Queryable will not be set per layer: all queries will be governed by visibility.
+
+### Structured Legends
+
+Proposed structure for structured legends:
+```js
+{
+  name: "string",
+  children: [
+    { icon: "red data url", label: "red part of the map" },
+    {
+      name: "wms",
+      children: [
+        { icon: "something other than legend graphic for layer A", label: "random text" },
+        { icon: "something else which is still not legend graphic for layer A", label: "holderIpsum.sentence()" },
+      ],
+      layerId: "wms-042",
+      index: "A"
+    },
+    {
+      name: "some feature layer",
+      children: [
+        { icon: "starfield.gif", label: "holderIspum.sentence(maxInt)" }
+      ],
+      layerId: "layer9000"
+    },
+    { icon: "green data url", label: "green part of the map" }
+
+  ]
+}
+```
