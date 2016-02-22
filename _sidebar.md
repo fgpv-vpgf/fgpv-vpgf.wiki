@@ -16,6 +16,7 @@ Developer Guide
   * [[Config Schema]]
 * [geoApi Developer Guide](https://github.com/fgpv-vpgf/geoApi/wiki/Developer-Guide)
 * [[Refreshing the geoApi Library]]
+* [[Weekly Repo Publication Steps]]
 
 Other
 * T & C of Use: [[English license|License_en]] | [[French license|License_fr]]
