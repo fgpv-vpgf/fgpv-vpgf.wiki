@@ -15,12 +15,12 @@ These objects house core information about a layer.  For now, they consist of th
 ```
 {
     layer: {ESRI API Layer Object},
-    attribs: {Attribute Data Object},
+    attribs: {Promise of Attribute Data Object},
     state: {Layer Config Object}
 }
 ```
 
-If the `attribs` property is not present, that indicates that the attribute situation has not yet been resolved; attributes are still downloading, or the system is still processing to determine if the layer has attributes.  If the property is an empty object, it indicates the layer has no attribute values available.
+If the `attribs` property (a Promise) will resolve when attributes are finished downloading.  If the layer has no attributes, the promise will resolve with an attribute object containing no indexes (i.e. no attributes).
 
 ## Layer Order 
 
