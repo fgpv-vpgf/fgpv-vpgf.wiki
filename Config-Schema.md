@@ -2,6 +2,10 @@
 
 TODO: copy top level sections notes from word doc.
 
+## Parsing Notes
+
+The configuration object may be composed from multiple sources, and all of these fragments can be combined to form a single configuration object.  Fragments do not have to validate against the config schema individually, but the final schema must validate.  It may be possible that not all config fragments are necessary for the initial loading of the map and the parser could take advantage of this to somehow identify the config fragments necessary for initial loading.  The parsing would be split between an initial config (i.e. a full, validating config object) and supplementary config fragments (objects which validate when merged with a config object).  This function is not critical for the initial release of the viewer but may result in a better user experience.
+
 ## Legend
 
 The viewer will have three options for legend types: `auto`, `symbols` or `structured` (`symbols` may remain unimplemented for some time as `auto` and `structured` have been the two types discussed and agreed upon by the wider team).
