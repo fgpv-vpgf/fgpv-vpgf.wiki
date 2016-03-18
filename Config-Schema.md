@@ -45,7 +45,7 @@ Example Dynamic Map Service:
 
 Entries can selected from different levels (ex: `[1, 6]`) and will imply the inclusion of all sublayers (in the example 2, 3, 4 would be included by 1.  Each layer included will also have the additional properties of `visibility` and `attributes`.  If `attributes` is not set then attributes will not be fetched for the layer nor will the datatable be active for the sublayer.  Queryable will not be set per layer: all queries will be governed by visibility.
 
-We assume the inclusion is properly formatted (ex: `[1,2]` will result in sublayer 2 being included twice - once under root and one more time under 1).
+We assume the inclusion is properly formatted (ex: `[1, 2]` will result in sublayer 2 being included twice - once under root and once more time under 1).
 
 ### Structured Legends
 
