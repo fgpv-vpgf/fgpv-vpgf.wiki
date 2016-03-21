@@ -18,6 +18,9 @@ Developer Guide
 * [[Refreshing the geoApi Library]]
 * [[Weekly Repo Publication Steps]]
 
+Design Docs
+* [[Bookmarking & URL Passing]]
+
 Other
 * T & C of Use: [[English license|License_en]] | [[French license|License_fr]]
 * [[PR Rotation]]
