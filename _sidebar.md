@@ -12,6 +12,7 @@ Developer Guide
   * [[Geo Tier|Geo Tier Architecture]]
     * [[Map Identify]]
   * [[Globals|Globals Architecture]]
+  * [[Application Startup Flow]]
   * [[Custom Attributes]]
   * [[Config Schema]]
 * [geoApi Developer Guide](https://github.com/fgpv-vpgf/geoApi/wiki/Developer-Guide)
