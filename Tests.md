@@ -2,9 +2,13 @@
 
 Open a terminal window:
 > \> npm install protractor -g
+
 > \> webdriver-manager update
+
 > \> npm run update-webdriver
+
 > \> gulp inject --protractor
+
 > \> npm start
 
 Open a second terminal:
