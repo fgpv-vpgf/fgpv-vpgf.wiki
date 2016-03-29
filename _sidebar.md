@@ -8,6 +8,7 @@ Git / Contributing Pages
 
 Developer Guide
 * [API Doc Site](https://fgpv-vpgf.github.io/#/)
+* [[Tests]]
 * Project Architecture
   * [[Geo Tier|Geo Tier Architecture]]
     * [[Map Identify]]
