@@ -17,6 +17,10 @@
 # global-registry.service
 
 * maps `window.RV` to angular service `globalRegistry`, which other angular things can easily access
+
+# config.service
+
+* Parses [[Custom Attributes]] from application HTML tag and applies values to the app.  Includes any RCS calls for additional configuration
 	
 # injector
 
