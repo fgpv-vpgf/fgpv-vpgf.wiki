@@ -56,6 +56,12 @@ This means we would need to make LOTS of decisions and there is an overhead in m
 
 Additionally, there is an **AngularUI** companion framework providing _additional_ functionality if you need it, like a **Bootstrap** written in pure **AngularJS** and **UI-Router**  to manage nested app states and views.
 
+## Desktop Installation
+
+The application currently requires node.js in the version 5 flavour.  `v5.10.1` seems to be treating people well.
+
+After cloning the repository, and ensuring the proper version of node.js is installed, running the command `npm install` will download dependencies.  In the case where the app is not building correctly, a first attempt at troubleshooting should be to delete the `node_modules` folder entirely and re-do the `npm install`
+
 ## Additional Tools
 
 ### Development
