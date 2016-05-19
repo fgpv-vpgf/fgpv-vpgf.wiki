@@ -29,5 +29,5 @@ If the assigned person is not in the office, suffering from meeting spam or othe
 
 ### Functional Specialist Groups
 
-UI: Alex, Spencer
-Backend: James, Aly
+* UI: Alex, Spencer
+* Backend: James, Aly
