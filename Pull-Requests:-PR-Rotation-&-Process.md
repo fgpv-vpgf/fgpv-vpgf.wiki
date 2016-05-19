@@ -26,3 +26,8 @@ If the assigned person is not in the office, suffering from meeting spam or othe
 3. Third review is performed (optional)
    * Only done if recommended by the secondary review, or if the merger is concerned with the PR
    * If the secondary reviewer did not identify a particular person to perform the review, this would fall to the next individual in the PR Rotation
+
+### Functional Specialist Groups
+
+UI: Alex, Spencer
+Backend: James, Aly
