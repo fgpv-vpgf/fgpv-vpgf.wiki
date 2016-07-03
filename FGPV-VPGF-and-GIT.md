@@ -76,7 +76,15 @@ git config --global alias.ba "branch -a"
 git config --global alias.st status
 git config --global alias.mt mergetool
 git config --global alias.hist "log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short"
-
+git config --global alias.mff "merge --ff-only"
+git config --global alias.pff "pull --ff-only"
+git config --global alias.rb rebase
+git config --global alias.rbc "rebase --continue"
+git config --global alias.lo "log --oneline"
+git config --global alias.fall "fetch --all"
+git config --global alias.dsf "!git diff --color $@ | diff-so-fancy"
+```
+```
 git cl https://github.com/<yourGitAccount>/fgpv-vpgf.git fgpv
 cd fgpv
 git remote add upstream https://github.com/fgpv-vpgf/fgpv-vpgf
