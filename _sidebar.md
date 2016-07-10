@@ -7,6 +7,7 @@ Git / Contributing Pages
 * [[Rebase Workflow]]
 
 Developer Guide
+* [[Meta Documentation|Meta-Documentation]]
 * [API Doc Site](https://fgpv-vpgf.github.io/#/)
 * [[Tests]]
 * Project Architecture
