@@ -1,18 +1,16 @@
 ## Pull Request Rotation:
 
-* `May 16 - May 20`: @cynngah
-* `May 23 - May 27`: @AleksueiR
-* `May 30 - Jun 03`: @alyec
-* `Jun 06 - Jun 10`: @spencerwahl
-* `Jun 13 - Jun 17`: @james-rae
-* `Jun 20 - Jun 24`: @cynngah
-* `Jun 27 - Jul 01`: @milesap
-* `Jul 04 - Jul 08`: VISIT WEEK
 * `Jul 11 - Jul 15`: @jolevesq
 * `Jul 18 - Jul 22`: @AleksueiR
 * `Jul 25 - Jul 29`: @alyec
 * `Aug 01 - Aug 05`: @spencerwahl
 * `Aug 15 - Aug 19`: @james-rae
+* `Aug 22 - Aug 26`: @cynngah
+* `Aug 29 - Sep 02`: @milesap
+* `Sep 05 - Sep 09`: @jolevesq
+* `Sep 12 - Sep 16`: @AleksueiR
+* `Sep 19 - Sep 23`: @alyec
+* `Sep 26 - Sep 30`: @james-rae
 
 If the assigned person is not in the office, suffering from meeting spam or otherwise unavailable the PR should be assigned to the next person on the list who is available.
 
