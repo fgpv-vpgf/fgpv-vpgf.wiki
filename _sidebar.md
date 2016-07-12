@@ -17,6 +17,7 @@ Developer Guide
   * [[Application Startup Flow]]
   * [[Custom Attributes]]
   * [[Config Schema]]
+  * [[External API]]
 * [geoApi Developer Guide](https://github.com/fgpv-vpgf/geoApi/wiki/Developer-Guide)
 * [[Refreshing the geoApi Library]]
 * [[Weekly Repo Publication Steps]]
