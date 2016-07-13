@@ -15,20 +15,20 @@ Federal Geospatial Platform Visualiser / Visualisateur pour la Plateforme géosp
 
 ## Getting Started
 
-**Requirements:**
+### Requirements:
 
 - [NodeJS](https://nodejs.org/)
 - [Bower](http://bower.io/) `npm install -g bower`
 - [Gulp](http://gulpjs.com/) `npm install -g gulp`
 
-**Running a local build:**
+### Running a local build:
 
 0. Clone repo
 0. Switch to `develop` branch for latest features (not guaranteed to be stable); `master` for stable, released code.
 0. Run `npm install` to install dependencies
 0. Run `gulp serve` to build and launch a dev server
 
-**Contributing:**
+### Contributing:
 
 0. Fork repo & create your own branch
 0. Make changes on your own fork & branch (add features/fix bugs/etc.); When adding a new feature, please add unit tests if you can.
