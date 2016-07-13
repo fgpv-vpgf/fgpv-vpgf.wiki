@@ -43,7 +43,27 @@ We use a fork and pull model for contributions, see our [contributing guidelines
 
 ## Gulp Tasks
 
-### Code Analysis
+### Most Important Commands
+
+- `gulp clean`
+
+    Remove all files from the build and temp folders.
+
+- `gulp test`
+
+    Runs all unit tests using karma runner, jasmine, and sinon with phantomjs. Depends on vet task, for code analysis. Can specify additional browser to run tests in karma.config.js.
+
+- `gulp serve:dev`
+
+    Serves the development code. The goal of building for development is to do it as fast as possible, to keep development moving efficiently. This task vet JS code and serves all code from the source folders and compiles SASS to CSS in a temp folder. Reload on file change.
+
+- `gulp dist`
+
+    Generate tgz and zip files for distribution [zip, tgz]
+
+
+###Other Commands
+#### Code Analysis
 
 - `gulp vet`
 
@@ -57,11 +77,7 @@ We use a fork and pull model for contributions, see our [contributing guidelines
 
     Performs code analysis using plato on all javascript files. Plato generates a report in the reports folder.
 
-### Testing
-
-- `gulp test`
-
-    Runs all unit tests using karma runner, jasmine, and sinon with phantomjs. Depends on vet task, for code analysis. Can specify additional browser to run tests in karma.config.js.
+#### Testing
 
 - `gulp test --coverage`
 
@@ -71,27 +87,19 @@ We use a fork and pull model for contributions, see our [contributing guidelines
 
     Runs a watch to run all unit tests.
 
-### Cleaning Up
-
-- `gulp clean`
-
-    Remove all files from the build and temp folders.
+#### Cleaning Up
 
 - `gulp clean-sass`
 
     Remove all styles from the temp folder.
 
-### Styles
+#### Styles
 
 - `gulp sass`
 
     Compile sass files to CSS, add vendor prefixes, and copy to the temp folder.
 
-### Serving Development Code
-
-- `gulp serve:dev`
-
-    Serves the development code. The goal of building for development is to do it as fast as possible, to keep development moving efficiently. This task vet JS code and serves all code from the source folders and compiles SASS to CSS in a temp folder. Reload on file change.
+#### Serving Development Code
 
 - `gulp serve:dev --test`
 
