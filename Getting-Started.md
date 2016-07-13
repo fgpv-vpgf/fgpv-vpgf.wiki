@@ -29,6 +29,7 @@ Running a local build:
 0. Run `gulp serve` to build and launch a dev server
 
 Contributing:
+
 0. Fork repo
 0. Create your own branch
 0. Make changes on your own fork (add features/fix bugs/etc.)
