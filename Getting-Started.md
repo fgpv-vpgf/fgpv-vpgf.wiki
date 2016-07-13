@@ -35,7 +35,7 @@ Contributing:
 0. Make changes on your own fork (add features/fix bugs/etc.)
 0. When adding a new feature, please add unit tests if you can.
 0. **run `gulp test` and make sure your changes pass all tests.**
-0. Add and commit your code. We have a special format for commit messages to follow for patch logs. See [contributing guidelines](https://github.com/fgpv-vpgf/fgpv-vpgf/blob/develop/CONTRIBUTING.md) for more detailed descriptions.
+0. Add and commit your code. We have a special format for commit messages to follow for the purpose of patch logs. See [contributing guidelines](https://github.com/fgpv-vpgf/fgpv-vpgf/blob/develop/CONTRIBUTING.md) for more detailed descriptions.
 0. `git fetch upstream` to fetch latest updates from the develop branch in main repo.
 0. `git rebase upstream/develop` to rebase your changes on top of the latest develop changes
 0. `git push -u origin <YOUR BRANCH NAME>`
