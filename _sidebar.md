@@ -1,6 +1,7 @@
 ### Navigation
 
 Git / Contributing Pages
+* [[Getting Started]]
 * [[Branching Strategy]]
 * [[Framework and libraries]]
 * [[FGPV-VPGF and GIT]]
