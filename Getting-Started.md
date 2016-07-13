@@ -30,10 +30,8 @@ Federal Geospatial Platform Visualiser / Visualisateur pour la Plateforme géosp
 
 **Contributing:**
 
-0. Fork repo
-0. Create your own branch
-0. Make changes on your own fork (add features/fix bugs/etc.)
-0. When adding a new feature, please add unit tests if you can.
+0. Fork repo & create your own branch
+0. Make changes on your own fork & branch (add features/fix bugs/etc.); When adding a new feature, please add unit tests if you can.
 0. **Run `gulp test` and make sure your changes pass all tests.**
 0. Add and commit your code. We have a special format for commit messages to follow for the purpose of patch logs. See [contributing guidelines](https://github.com/fgpv-vpgf/fgpv-vpgf/blob/develop/CONTRIBUTING.md) for more detailed descriptions.
 0. `git fetch upstream` to fetch latest updates from the develop branch in main repo.
