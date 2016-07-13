@@ -41,6 +41,15 @@ Federal Geospatial Platform Visualiser / Visualisateur pour la Plateforme géosp
 
 We use a fork and pull model for contributions, see our [contributing guidelines](https://github.com/fgpv-vpgf/fgpv-vpgf/blob/develop/CONTRIBUTING.md) for more detailed descriptions.
 
+## Rebase Workflow
+
+We use `git rebase` to integrate new changes into our code. It modifies the commit history into one clean timeline.
+
+
+
+
+For a more detailed article on rebase workflow, check out [this tutorial](https://www.atlassian.com/git/tutorials/merging-vs-rebasing/conceptual-overview).
+
 ## Gulp Tasks
 
 ### Most Important Commands
