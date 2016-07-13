@@ -23,12 +23,24 @@ Requirements:
 
 Running a local build:
 
-0. Checkout the repo
-0. Switch to the develop branch (master is for stable, released code)
+0. Clone repo
+0. Switch to `develop` branch for latest features (not guaranteed to be stable); `master` for stable, released code.
 0. Run `npm install` to install dependencies
 0. Run `gulp serve` to build and launch a dev server
 
-We use a fork and pull model for contributions, see our [contributing guidelines](https://github.com/fgpv-vpgf/fgpv-vpgf/blob/develop/CONTRIBUTING.md) for more details.
+Contributing:
+0. Fork repo
+0. Create your own branch
+0. Make changes on your own fork (add features/fix bugs/etc.)
+0. When adding a new feature, please add unit tests if you can.
+0. **run `gulp test`** and make sure your code passes all tests.
+0. Add and commit your code. We have a special format for commit messages to follow for patch logs. See [contributing guidelines](https://github.com/fgpv-vpgf/fgpv-vpgf/blob/develop/CONTRIBUTING.md) for more detailed descriptions.
+0. `git fetch upstream` to fetch latest updates from the develop branch in main repo.
+0. `git rebase upstream/develop` to rebase your changes on top of the latest develop changes
+0. `git push -u origin <YOUR BRANCH NAME>`
+0. Open new pull request from main repo and make sure base branch is `fgpv-vpgf/develop` and *NOT* master.
+
+We use a fork and pull model for contributions, see our [contributing guidelines](https://github.com/fgpv-vpgf/fgpv-vpgf/blob/develop/CONTRIBUTING.md) for more detailed descriptions.
 
 ## Gulp Tasks
 
