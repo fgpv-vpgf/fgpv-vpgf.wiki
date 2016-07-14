@@ -48,9 +48,7 @@ We use `git rebase` to integrate new changes into our code. It modifies the comm
 If you were working from an old version of the develop branch, your commit history has essentially diverged from develop. When you rebase, you are updating your develop branch to the latest version, and then putting your commits on top of that. Here's a visualization of the process:
 
 
-[rebasing workflow][http://i.imgur.com/kyMy3qU.gif]
-
-
+![](http://i.imgur.com/kyMy3qU.gif])
 
 
 For a more detailed article on rebase workflow, check out [this tutorial](https://www.atlassian.com/git/tutorials/merging-vs-rebasing/conceptual-overview).
