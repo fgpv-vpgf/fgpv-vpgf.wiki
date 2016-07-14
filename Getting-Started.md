@@ -45,7 +45,10 @@ We use a fork and pull model for contributions, see our [contributing guidelines
 
 We use `git rebase` to integrate new changes into our code. It modifies the commit history into one clean timeline.
 
-If you were working from an old version of the develop branch, your commit history has essentially diverged from develop. When you rebase, you are updating your develop branch to the latest version, and then putting your commits on top of that. Here's a visualization of the process:
+If you were working from an old version of the develop branch, your commit history has essentially diverged from develop. When you rebase, you are updating your develop branch to the latest version, and then putting your commits on top of that. 
+We usually rebase on top of our develop branch using `git rebase upstream/develop`
+
+Here's a visualization of the process:
 
 
 ![](http://i.imgur.com/kyMy3qU.gif])
