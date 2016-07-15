@@ -19,6 +19,7 @@ Developer Guide
   * [[Custom Attributes]]
   * [[Config Schema]]
   * [[External API]]
+    *[[Clip-Zip-Ship Plugin]]
 * [geoApi Developer Guide](https://github.com/fgpv-vpgf/geoApi/wiki/Developer-Guide)
 * [[Refreshing the geoApi Library]]
 * [[Weekly Repo Publication Steps]]
