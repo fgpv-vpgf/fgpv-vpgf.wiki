@@ -4,6 +4,7 @@
 * `Jul 18 - Jul 22`: @AleksueiR
 * `Jul 25 - Jul 29`: @alyec
 * `Aug 01 - Aug 05`: @spencerwahl
+* `Aug 08 - Aug 12`: @glitch-bot
 * `Aug 15 - Aug 19`: @james-rae
 * `Aug 22 - Aug 26`: @cynngah
 * `Aug 29 - Sep 02`: @milesap
