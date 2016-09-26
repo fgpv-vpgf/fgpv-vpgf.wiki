@@ -26,6 +26,7 @@ Developer Guide
 
 Design Docs
 * [[Bookmarking & URL Passing]]
+* [[Focus Management]]
 
 Other
 * T & C of Use: [[English license|License_en]] | [[French license|License_fr]]
