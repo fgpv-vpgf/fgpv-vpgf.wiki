@@ -15,9 +15,16 @@ Interacting with the viewer:
   - Tab - skips to the next focusable element on the page after the viewer container
   - Shift + Enter - exists the viewer and moves focus to the next focusable element
   - Shift + Tab - goes to the previous focusable element
+  - Suggestion:  Pressing "Esc" multiple times shows a notification explaining that "Shift + Enter" can be used to exit the viewer; just "Esc" cannot be used as pressing it closes open panels; as an option, if no panel/menu can be closed, "Esc" exits the viewer
 - When the viewer is activated, the tab order is confined to the viewer container 
 
 Unfortunately, all this means the focus needs to be actively managed by us.
+
+#### On Intention Detection
+
+To determine if a click (mouse, keyboard, or a tab) happened outside the viewer, instead of trying to check when the clicked element is located, the visual positioning should be used instead. If the coordinates of the click event are inside the viewer container, the click is considered inside the viewer and the focus should be re-captured if it escapes; otherwise, the click is considered belonging to the host page and the focus should not be recaptured (the viewer must deactivate at this point)
+
+For elements that might "poke" out of the viewer container, (like the drop down menu for example), **[ check if it's an angular menu | insert other bright idea here]...**
 
 #### Proposed focus behaviours
 
@@ -27,10 +34,14 @@ There seem to be many edge cases when managing focus and handling simultaneous k
 
 - Clicking an activation dialog with a mouse activates the viewer and closes the dialog
 - When map object get focus, arrow keys pan the map; +/- keys zoom the map; "Enter" triggers identify; (check out how Google map does keyboard navigation)
+  - a modifier key to pan slower when using keyboard
+  - instead of crosshairs use a shape (a circle or a box that matches the identify buffer size) (good to have for touch as well)
+
 - When the user mouse-clicks a truly focusable element, the viewer activates without showing an activatin dialog and a focus moves to that element (browser default behavour)
 - When the user mouse-clicks a non-focusable element, the viewer activates without showing an activation dialog
-  - ~~the focus is removed from the currently focused element and placed on the document body~~ (browser default behaviour)
-  - ~~the clicked element is stored and the next time "Tab" or "Shift Tab" is pressed, the focus moves to the next or previous focusable element counting from the stored one~~ (browser default behaviour)
+  - browser default behaviour
+- Tabbing to the viewer and focusing on it actually focuses on the map; after activation, arrow keys should pan the map
+
 
 _**Note:**_ This implies that clicking anywhere in the viewer activates the focus manager.
 
@@ -38,10 +49,11 @@ _**Note:**_ This implies that clicking anywhere in the viewer activates the focu
 
 - When the user mouse-clicks outside the viewer, the viewer deactivates
 - ~~When the user mouse-clicks a truly focusable element inside the viewer, a focus - moves to that element (browser default behavour)~~ (default browser action)
-- ~~When the user clicks a non-focusable element inside the viewer~~
-  - ~~the focus is removed from the currently focused element and placed on the document body~~
-  - ~~the clicked element is stored and the next time "Tab" or "Shift Tab" is pressed, the focus moves to the next or previous focusable element counting from the stored one~~
-  - ~~the map is considered a "focusable" element here~~
+- ~When the user clicks a non-focusable element inside the viewer
+  - the map is considered a "focusable" element here
+    - clicking on the map with a mouse, sets focus on the map
+    - triggering identify with a keyboard sets focus on the close button on the identify panel
+
 - When the viewer is a single-page app (https://github.com/fgpv-vpgf/fgpv-vpgf/issues/834):
   - The viewer is activated automatically
   - The activation dialog is not shown at any point
@@ -53,6 +65,8 @@ _**Note:**_ This implies that clicking anywhere in the viewer activates the focu
   - Pressing "Shift + Tab" when the activation dialog is displayed moves the focus to the address field
 
 _**Note:**_ There is no solution yet to determine first element condition. For example, when there are multiple maps on a page, one viewer may mistakenly believe it is a first element if it is first to load.
+
+***Further Note:*** a css selector for finding focusable elements can be updated to include the viewer container; bootstrap can be made to announce when a new map is dynamically injected into the host page
 
 - When the viewer is the last (focusable?) element on a host page:
   - The activation dialog is shown when the viewer gets focus
