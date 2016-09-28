@@ -1,6 +1,5 @@
 ### Focus Management
 
-
 To be accessible and WCAG 2 compliant, the viewer needs to support keyboard users as well as mice-wielding ones (by extension, dual-class power users who use both devices also need to be thought of). Angular Material does a lot up-front to support keyboard accessibility, but not everything that is needed. Some things that go wrong: 
 
 - the viewer is embedded into a host page and although it's boxed off from the rest of the content, drop-down menu are rendered outside of that container messing up the tab order (the focus is lost when the menu is closed and it goes back to the top of the page)
@@ -28,20 +27,21 @@ There seem to be many edge cases when managing focus and handling simultaneous k
 
 - Clicking an activation dialog with a mouse activates the viewer and closes the dialog
 - When map object get focus, arrow keys pan the map; +/- keys zoom the map; "Enter" triggers identify; (check out how Google map does keyboard navigation)
-- When the focus moves outside of the viewer unintentionally (selecting an option in a drop-down menu, closing a panel using a "Close" button, etc.), it's recaptured and returned to the element which had focus (or next/previous if that one was destroyed)
 - When the user mouse-clicks a truly focusable element, the viewer activates without showing an activatin dialog and a focus moves to that element (browser default behavour)
 - When the user mouse-clicks a non-focusable element, the viewer activates without showing an activation dialog
-  - the focus is removed from the currently focused element and placed on the document body
-  - the clicked element is stored and the next time "Tab" or "Shift Tab" is pressed, the focus moves to the next or previous focusable element counting from the stored one
+  - ~~the focus is removed from the currently focused element and placed on the document body~~ (browser default behaviour)
+  - ~~the clicked element is stored and the next time "Tab" or "Shift Tab" is pressed, the focus moves to the next or previous focusable element counting from the stored one~~ (browser default behaviour)
+
+_**Note:**_ This implies that clicking anywhere in the viewer activates the focus manager.
 
 ##### When active:
 
 - When the user mouse-clicks outside the viewer, the viewer deactivates
-- When the user mouse-clicks a truly focusable element inside the viewer, a focus - moves to that element (browser default behavour)
-- When the user clicks a non-focusable element inside the viewer, 
-  - the focus is removed from the currently focused element and placed on the document body
-  - the clicked element is stored and the next time "Tab" or "Shift Tab" is pressed, the focus moves to the next or previous focusable element counting from the stored one
-  - the map is considered a "focusable" element here
+- ~~When the user mouse-clicks a truly focusable element inside the viewer, a focus - moves to that element (browser default behavour)~~ (default browser action)
+- ~~When the user clicks a non-focusable element inside the viewer~~
+  - ~~the focus is removed from the currently focused element and placed on the document body~~
+  - ~~the clicked element is stored and the next time "Tab" or "Shift Tab" is pressed, the focus moves to the next or previous focusable element counting from the stored one~~
+  - ~~the map is considered a "focusable" element here~~
 - When the viewer is a single-page app (https://github.com/fgpv-vpgf/fgpv-vpgf/issues/834):
   - The viewer is activated automatically
   - The activation dialog is not shown at any point
@@ -51,6 +51,15 @@ There seem to be many edge cases when managing focus and handling simultaneous k
   - Pressing "Tab" after the page loads focuses on the viewer
   - The activation dialog is shown when the viewer gets focus
   - Pressing "Shift + Tab" when the activation dialog is displayed moves the focus to the address field
+
+_**Note:**_ There is no solution yet to determine first element condition. For example, when there are multiple maps on a page, one viewer may mistakenly believe it is a first element if it is first to load.
+
 - When the viewer is the last (focusable?) element on a host page:
   - The activation dialog is shown when the viewer gets focus
   - Pressing "Shift + Enter" (exiting the viewer) moves the focus to the address field
+
+_**Note:**_ No solution yet, see above
+
+- When the focus moves outside of the viewer unintentionally (selecting an option in a drop-down menu, closing a panel using a "Close" button, etc.), it's recaptured and returned to the element which had focus (or next/previous if that one was destroyed)
+
+_**Note:**_ We don't yet determine intentional focus movements. Currently we watch for focusout events with `relatedTargets` going nowhere (`null`), a sign indicating the element with focus is being hidden/destroyed. 
