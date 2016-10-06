@@ -24,7 +24,7 @@ Unfortunately, all this means the focus needs to be actively managed by us.
 
 To determine if a click (mouse, keyboard, or a tab) happened outside the viewer, instead of trying to check when the clicked element is located, the visual positioning should be used instead. If the coordinates of the click event are inside the viewer container, the click is considered inside the viewer and the focus should be re-captured if it escapes; otherwise, the click is considered belonging to the host page and the focus should not be recaptured (the viewer must deactivate at this point)
 
-For elements that might "poke" out of the viewer container, (like the drop down menu for example), **[ check if it's an angular menu | insert other bright idea here]...**
+For elements that might "poke" out of the viewer container, (like the drop down menu for example), check if that item or any of its parents (up to `body`) has a `rv-*` class set. This will indicate relationship to the currently active viewer (you can't open a menu in another viewer without activating it first - an act of opening the menu will activate it). **[ check if it's an angular menu | insert other bright idea here]...**
 
 #### Proposed focus behaviours
 
