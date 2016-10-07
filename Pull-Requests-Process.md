@@ -1,19 +1,9 @@
-## Pull Request Rotation:
+## Pull Request Process
 
-* `Jul 11 - Jul 15`: @jolevesq
-* `Jul 18 - Jul 22`: @AleksueiR
-* `Jul 25 - Jul 29`: @alyec
-* `Aug 01 - Aug 05`: @spencerwahl
-* `Aug 08 - Aug 12`: @glitch-bot
-* `Aug 15 - Aug 19`: @james-rae
-* `Aug 22 - Aug 26`: @cynngah
-* `Aug 29 - Sep 02`: @milesap
-* `Sep 05 - Sep 09`: @jolevesq
-* `Sep 12 - Sep 16`: @AleksueiR
-* `Sep 19 - Sep 23`: @alyec
-* `Sep 26 - Sep 30`: @james-rae
-
-If the assigned person is not in the office, suffering from meeting spam or otherwise unavailable the PR should be assigned to the next person on the list who is available.
+- a PR can be opened at any time
+- PRs must be assigned when they are opened (try to pick someone familiar with the area of the code being changed)
+- reviewers should announce on gitter before merging if the PR has been open for less than an hour (e.g. if this is a quick bugfix try to call out before merging in case anyone wants to have a look)
+- reviewers must announce on gitter before merging if multiple PRs are reviewed and ready to be merged for the same project
 
 ## Tiered Review Process
 
