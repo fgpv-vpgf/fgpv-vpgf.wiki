@@ -18,6 +18,7 @@ Developer Guide
   * [[Application Startup Flow]]
   * [[Custom Attributes]]
   * [[Config Schema]]
+  * [[Bookmark Formats]]
   * [[External API]]
     * [[Clip-Zip-Ship Plugin]]
 * [geoApi Developer Guide](https://github.com/fgpv-vpgf/geoApi/wiki/Developer-Guide)
