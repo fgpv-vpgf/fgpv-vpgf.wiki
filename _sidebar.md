@@ -30,4 +30,4 @@ Design Docs
 
 Other
 * T & C of Use: [[English license|License_en]] | [[French license|License_fr]]
-* [[Pull-Requests:-PR-Rotation-&-Process]]
+* [[Pull-Requests Process]]
