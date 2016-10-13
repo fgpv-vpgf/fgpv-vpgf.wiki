@@ -116,7 +116,7 @@ Additional ideas not yet captured in the spec
 
 `<Basemap Id>` is the id of the active basemap.
 
-`<Blank Basemap Flag>` is a binary flag indicating the basemap is in blank mode. Blank mode means there is a basemap, but it is set to be invisible. `1` for blank mode, `0` for normal mode.
+`<Blank Basemap Flag>` is a binary flag (encoded as a character) indicating the basemap is in blank mode. Blank mode means there is a basemap, but it is set to be invisible. `1` for blank mode, `0` for normal mode.
 
 `<X-Coord>` and `<Y-Coord>` are the co-ordinates of the center of the map on the screen.  Units are defined by the projection of the `<Basemap Id>`.
 
@@ -126,7 +126,7 @@ Additional ideas not yet captured in the spec
 
 `<Layer Item>` = `<Layer Code><Layer Settings><Children Info><Layer Id>`
 
-`<Layer Code>` is a two digit code specifying the layer type.  Values are
+`<Layer Code>` is a two character digit code specifying the layer type.  Values are
 
 * `00` - Feature Layer
 * `01` - WMS Layer
@@ -150,7 +150,7 @@ Additional ideas not yet captured in the spec
 
 `<Children Info>` is a list of zero or more `<Child Item>`.  Since `<Child Item>` has a fixed size, there is no delimiter.  This will only have content for Dynamic Layers; all other types will have an empty list and `<Child Count>` will be 0.  The order of `<Child Item>` matters, as it determines which items are children of a root-level sub layer.  Children of a root-level sub-layer must immediately follow the root-level entry. See `<Root Flag>` below.  E.g. `<Root A><Child 1 of A><Child 2 of A><Root B><Child 1 of B><Root C><Root D><Child 1 of D>`
 
-`<Child Item>` represents a sublayer of a Dynamic service. It is a blob of binary data encoded in 6 hex characters.  Contents `<Opacity><Visibility><Query><Root Flag><Layer Index>`.  **Note** that we technically have 2 bytes left over in this structure as is, so we could buff our `<Layer Index>` to an upper limit of 16,384 if we desired.
+`<Child Item>` represents a sublayer of a Dynamic service. It is a blob of binary data encoded in 6 hex characters.  Contents `<Opacity><Visibility><Query><Root Flag><Layer Index>`.  **Note** that we technically have 2 bits left over in this structure as is, so we could buff our `<Layer Index>` to an upper limit of 16,384 if we desired.
 
 `<Root Flag>` is a binary flag indicating if the `<Child Item>` is at the root of the layer in the legend. `1` for a root item, `0` for a child of a root item.  1 bit!
 
