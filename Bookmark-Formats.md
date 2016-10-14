@@ -107,9 +107,10 @@ Additional ideas not yet captured in the spec
   * The `pull` proposal iterates over the properties of the master config structure, and looks to see if the config fragment from the bookmark has matching properties. If so, it will update the master config. Anything in the bookmark config fragment that is not defined in the master config will be ignored.
   * Benefit of the `pull` approach is that we can encode all properties for all layer types (i.e. any layer has an identical layout in the bookmark), and any properties that don't apply to a specific layer will be ignored when reconstructing the config file from the bookmark.  The proposal below still uses the identical layout format, but requires layer-type specific logic to identify which properties to ignore when the bookmark is consumed.
   * Potential risk of the `pull` approach is there is no way to get a new property into the config from the bookmark. If we have defaulting with full coverage of properties, this should be ok. However if we have a situation where the lack of a property is an acceptable default, we run into problems (e.g. the newly proposed `layer.controls` config entry has meaning when it is not defined).
-* The Layer Code is currently in two-char decimal to allow quick casting to an integer, which is used as an index to an array.  We could shrink to one hex char if we are comfortable that we will never have more than 16 layer types.  Or have fun and go with base-36.
-  * We can also consider dropping the code. Technically we could use the Layer Id to traverse the config file and derive the layer type from there.  We save some chars but require an array traversal.
-
+* Possible refactor to always store the X and Y co-ordinates in Lat/Long with a fixed precision.
+  * Avoids encoding massive decimal information due to rounding when using meters-based projections (e.g. `11222333.599999999999` converts to `85.293945`)
+  * Requires an additional point projection when encoding and decoding the bookmark.
+  
 `C,<Basemap>,<X-Coord>,<Y-Coord>,<Scale>,<Layer Info>`
 
 `<Basemap>` = `<Basemap Id><Blank Basemap Flag>`
@@ -126,15 +127,15 @@ Additional ideas not yet captured in the spec
 
 `<Layer Item>` = `<Layer Code><Layer Settings><Children Info><Layer Id>`
 
-`<Layer Code>` is a two character digit code specifying the layer type.  Values are
+`<Layer Code>` is a hex digit specifying the layer type.  Values are
 
-* `00` - Feature Layer
-* `01` - WMS Layer
-* `02` - Tile Layer
-* `03` - Dynamic Layer
-* `04` - Image Layer
+* `0` - Feature Layer
+* `1` - WMS Layer
+* `2` - Tile Layer
+* `3` - Dynamic Layer
+* `4` - Image Layer
 
-`<Layer Settings>` define properties of the layer.  It is a blob of binary data encoded in 5 hex characters. The layout is the same regardless of `<Layer Code>`; properties that don't apply to the given layer code will be given a default or arbitrary value, and will be ignored when the bookmark is consumed.  Contents are `<Opacity><Visibility><Bounding Box><Snapshot><Query><Child Count>`
+`<Layer Settings>` = `<Opacity><Visibility><Bounding Box><Snapshot><Query><Child Count>`. Defines the properties of the layer.  It is a blob of binary data encoded in 5 hex characters. The layout is the same regardless of `<Layer Code>`; properties that don't apply to the given layer code will be given a default or arbitrary value, and will be ignored when the bookmark is consumed.
 
 `<Opacity>` is an integer specifying the opacity. Values between `0` and `100` are valid.  It is stored using 7 bits.
 
@@ -150,7 +151,7 @@ Additional ideas not yet captured in the spec
 
 `<Children Info>` is a list of zero or more `<Child Item>`.  Since `<Child Item>` has a fixed size, there is no delimiter.  This will only have content for Dynamic Layers; all other types will have an empty list and `<Child Count>` will be 0.  The order of `<Child Item>` matters, as it determines which items are children of a root-level sub layer.  Children of a root-level sub-layer must immediately follow the root-level entry. See `<Root Flag>` below.  E.g. `<Root A><Child 1 of A><Child 2 of A><Root B><Child 1 of B><Root C><Root D><Child 1 of D>`
 
-`<Child Item>` represents a sublayer of a Dynamic service. It is a blob of binary data encoded in 6 hex characters.  Contents `<Opacity><Visibility><Query><Root Flag><Layer Index>`.  **Note** that we technically have 2 bits left over in this structure as is, so we could buff our `<Layer Index>` to an upper limit of 16,384 if we desired.
+`<Child Item>` = `<Opacity><Visibility><Query><Root Flag><Layer Index>`.  Represents a sublayer of a Dynamic service. It is a blob of binary data encoded in 6 hex characters.  **Note** that we technically have 2 bits left over in this structure as is, so we could buff our `<Layer Index>` to an upper limit of 16,384 if we desired.
 
 `<Root Flag>` is a binary flag indicating if the `<Child Item>` is at the root of the layer in the legend. `1` for a root item, `0` for a child of a root item.  1 bit!
 
