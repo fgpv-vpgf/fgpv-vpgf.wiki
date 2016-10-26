@@ -93,6 +93,7 @@
 Additional ideas not yet captured in the spec
 * If we want to have fun and adopt base-36 numbers, might be able to squish things down further.  Havn't done any math on it yet.
 * Proposal to change the bookmark-to-config process from a `push` to a `pull` approach.
+  * NOTE this whole topic may be invalidated after the state snapshot refactor happens
   * The current `push` approach takes the config fragment generated from bookmark data and merges it into the existing/defaulted master config structure.  Any existing properties are overwritten. Any new properties are added.
   * The `pull` proposal iterates over the properties of the master config structure, and looks to see if the config fragment from the bookmark has matching properties. If so, it will update the master config. Anything in the bookmark config fragment that is not defined in the master config will be ignored.
   * Benefit of the `pull` approach is that we can encode all properties for all layer types (i.e. any layer has an identical layout in the bookmark), and any properties that don't apply to a specific layer will be ignored when reconstructing the config file from the bookmark.  The proposal below still uses the identical layout format, but requires layer-type specific logic to identify which properties to ignore when the bookmark is consumed.
