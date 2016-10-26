@@ -6,7 +6,7 @@ To be accessible and WCAG 2 compliant, the viewer needs to support keyboard user
 
 Before we go into how it works, there are some key concepts you'll need to be aware of that affect all parts of the viewer:
 
-- The `$rootElement` must have an `rv-trap-focus` property set (more on this later)
+- The `$rootElement` has an `rv-trap-focus` property set in `bootstrap.js` (more on this later)
 - Any element which is not a descendent of `$rootElement` but should be considered a part of the viewer must have an `rv-trap-focus` property set with a value equal to the `$rootElement` id property
 - The javascript prototype functions `focus`, `preventDefault`, `stopPropagation`, and `stopImmediatePropagation` are disabled for all elements and descendents of an `rv-trap-focus`.
     - To set focus, use `focusService.setFocus(myElement)`
