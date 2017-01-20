@@ -10,6 +10,14 @@ Git / Contributing Pages
 Developer Guide
 * [[Meta Documentation|Meta-Documentation]]
 * [API Doc Site](https://fgpv-vpgf.github.io/#/)
+* Plugins
+  * Introduction
+  * Base Plugins
+    * BasePlugin
+    * MenuItem
+  * Core Plugins
+    * BackToCart
+  * Creating your own plugin
 * [[Tests]]
 * Project Architecture
   * [[Geo Tier|Geo Tier Architecture]]
