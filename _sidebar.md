@@ -16,7 +16,7 @@ Developer Guide
   * [[Base Plugins]]
     * [[BasePlugin]]
     * [[MenuItem]]
-  * [[Creating your own plugins]]
+  * [[Creating your own]]
 * [[Tests]]
 * Project Architecture
   * [[Geo Tier|Geo Tier Architecture]]
