@@ -13,10 +13,10 @@ Developer Guide
 * Plugins
   * [[Introduction]]
   * Base Plugins
-    * BasePlugin
-    * MenuItem
-  * Core Plugins
-    * BackToCart
+    * [[BasePlugin]]
+    * [[MenuItem]]
+  * [[Core Plugins]]
+    * [[BackToCart]]
   * [[Creating your own plugins]]
 * [[Tests]]
 * Project Architecture
