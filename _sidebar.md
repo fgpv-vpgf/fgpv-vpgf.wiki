@@ -10,8 +10,7 @@ Git / Contributing Pages
 Developer Guide
 * [[Meta Documentation|Meta-Documentation]]
 * [API Doc Site](https://fgpv-vpgf.github.io/#/)
-* Plugins
-  * [[Introduction]]
+* [[Plugins]]
   * [[Base Plugins]]
     * [[BasePlugin]]
     * [[MenuItem]]
