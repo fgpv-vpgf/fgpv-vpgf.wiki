@@ -12,7 +12,7 @@ Developer Guide
 * [API Doc Site](https://fgpv-vpgf.github.io/#/)
 * Plugins
   * [[Introduction]]
-  * Base Plugins
+  * [[Base Plugins]]
     * [[BasePlugin]]
     * [[MenuItem]]
   * [[Core Plugins]]
