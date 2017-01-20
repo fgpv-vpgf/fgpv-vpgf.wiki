@@ -17,7 +17,7 @@ Developer Guide
     * MenuItem
   * Core Plugins
     * BackToCart
-  * Creating your own plugin
+  * [[Creating your own plugins]]
 * [[Tests]]
 * Project Architecture
   * [[Geo Tier|Geo Tier Architecture]]
