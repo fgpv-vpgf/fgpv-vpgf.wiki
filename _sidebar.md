@@ -11,11 +11,11 @@ Developer Guide
 * [[Meta Documentation|Meta-Documentation]]
 * [API Doc Site](https://fgpv-vpgf.github.io/#/)
 * [[Plugins]]
+  * [[Core Plugins]]
+    * [[BackToCart]]
   * [[Base Plugins]]
     * [[BasePlugin]]
     * [[MenuItem]]
-  * [[Core Plugins]]
-    * [[BackToCart]]
   * [[Creating your own plugins]]
 * [[Tests]]
 * Project Architecture
