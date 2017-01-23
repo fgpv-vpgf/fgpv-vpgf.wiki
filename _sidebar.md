@@ -16,6 +16,7 @@ Developer Guide
   * [[Base Plugins]]
     * [[BasePlugin]]
     * [[MenuItem]]
+  * [[External Plugins]]
   * [[Creating your own]]
 * [[Tests]]
 * Project Architecture
