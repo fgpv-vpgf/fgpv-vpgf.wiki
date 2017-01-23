@@ -1,7 +1,7 @@
 Plugins are exactly what they sound like, they add or modify viewer functionality. On a high level there are three kinds of plugins:
-- `core` plugins can be used immediately to modify the viewer. They are created and maintained by us, and come bundled with the viewer code so no additional files need to be loaded. `BackToCart` is a `core` plugin.
-- `external` plugins can be third party plugins or ones you create yourself. You'll need to ensure these plugins are loaded along with the map, usually in an external file. Some external plugins are created and maintained by us. 
-- `base` plugins are the same as `core` plugins except they are more 'abstract'. For example, `MenuItem` is a `base` plugin that lets you create a menu link. They don't do anything useful right off the bat like a `core` or `external` plugin, but they contain all the code needed to make one. In fact, all plugins must extend a base plugin. 
+- [[Core Plugins]] can be used immediately to modify the viewer. They are created and maintained by us, and come bundled with the viewer code so no additional files need to be loaded. `BackToCart` is a `core` plugin.
+- [[External Plugins]] plugins can be third party plugins or ones you create yourself. You'll need to ensure these plugins are loaded along with the map, usually in an external file. Some external plugins are created and maintained by us. 
+- [[Base Plugins]] are the same as `core` plugins except they are more 'abstract'. For example, `MenuItem` is a `base` plugin that lets you create a menu link. They don't do anything useful right off the bat like a `core` or `external` plugin, but they contain all the code needed to make one. In fact, all plugins must extend a base plugin. 
 
 ### HelloWorldPlugin example
 
