@@ -8,8 +8,7 @@ Git / Contributing Pages
 * [[Rebase Workflow]]
 
 Developer Guide
-* [[Meta Documentation|Meta-Documentation]]
-* [API Doc Site](https://fgpv-vpgf.github.io/#/)
+* [[Architecture Overview]]
 * [[Plugins]]
   * [[Core Plugins]]
     * [[BackToCart]]
@@ -17,6 +16,8 @@ Developer Guide
     * [[BasePlugin]]
     * [[MenuItem]]
   * [[External Plugins]]
+* [[Meta Documentation|Meta-Documentation]]
+* [API Doc Site](https://fgpv-vpgf.github.io/#/)
 * [[Tests]]
 * Project Architecture
   * [[Geo Tier|Geo Tier Architecture]]
