@@ -44,11 +44,11 @@ We create a class named `HelloWorldPlugin`. More importantly, we extend it with 
 
 `init (alertText) {`
 
-The `init` method is special to all plugin types in that it is called when the plugin is initialized by the viewer. This is where we can add code that we want executed on plugin startup. We can add any number of parameters here, you'll see in a bit that we define the value of these parameters when we register the plugin.
+The `init` method is special to all plugin types in that it is called when the plugin is initialized by the viewer. This is where we can add code that we want executed on plugin startup. We can add any number of parameters here, and as you saw above, we passed a string value when registering this plugin.
 
 `this.alertText = alertText.format(this.api.appInfo.id);`
 
-This is easy. We're just setting a property of this class, namely `alertText` to whatever we pass in when we register the plugin. We only twist, we replace an occurance of '{0}' in our passed string with the viewers id. The viewers api is available via `this.api`, and in this case `appInfo.id` contains the viewer id.
+Here we're just setting a property of this class, namely `alertText` to whatever we passed in on plugin registration. The only twist - we replaced the occurance of '{0}' in our string with the viewers id. The viewers api is available via `this.api`, and in this case `appInfo.id` contains the viewer id. -- FIXME: Reference API here --
 
 `get name () {`
 
