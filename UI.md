@@ -3,7 +3,7 @@ The UI module is where most of the viewers visible elements can be found. Use th
 | Submodule Names   |         |          |
 |-------------------|---------|----------|
 | [appbar](#appbar) | [basemap](#basemap) | [common](#common)   |
-| [details](#details)           | export  | filters  |
+| [details](#details)           | [export](#export)  | filters  |
 | help              | loader  | mapnav   |
 | metadata          | panels  | settings |
 | sidenav           | toc     | toolbox  |
@@ -39,13 +39,11 @@ Home to any directive or service which can be used by other sub-modules for ui r
 
 # Details
 
-![](http://i.imgur.com/OvRHflV.png)
-
 ![](http://i.imgur.com/hACN8PQ.png)
 
 ![](http://i.imgur.com/0MYguZO.png)
 
-Both the left details panel and the right datatable in the above screenshot are a part of the details sub-module. This sub-module has many parts:
+Some notable directives and services in this sub-module include:
 
 | File Name         | Description |
 |-------------------|-----------|
@@ -53,5 +51,13 @@ Both the left details panel and the right datatable in the above screenshot are 
 | details.directive.js | Handles the detail view logic including the selecting of a layer and its display |
 | details-content.directives.js | Responsible for displaying layer data |
 | details-header.directive.js | Handles the logic for closing and expanding/collapsing the datatable |
-| details-record-esrifeature.directive.js | renders a single identify result from an esri feature (and dynamic) layers |
-| layer-list-slider.directive.js | handles the in/out sliding of the details panel. The panel slides open when either any point layer is focused or on mouseover. It closes when no point layers have focus, no mouseover, or the user clicked on a point layer. |
+| details-record-esrifeature.directive.js | Renders a single identify result from an esri feature (and dynamic) layers |
+| layer-list-slider.directive.js | Handles the in/out sliding of the details panel. The panel slides open when either any point layer is focused or on mouseover. It closes when no point layers have focus, no mouseover, or the user clicked on a point layer. |
+
+You should not put any 
+
+# Export
+
+![](http://i.imgur.com/AgwFx6Z.png)
+
+Allows the map to be exported in image format. This includes functionality for rendering the map, legend, scale bar, and north arrow. 
