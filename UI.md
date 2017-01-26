@@ -39,7 +39,11 @@ Home to any directive or service which can be used by other sub-modules for ui r
 
 # Details
 
-![](http://i.imgur.com/RV3vYPU.png)
+![](http://i.imgur.com/OvRHflV.png)
+
+![](http://i.imgur.com/hACN8PQ.png)
+
+![](http://i.imgur.com/0MYguZO.png)
 
 Both the left details panel and the right datatable in the above screenshot are a part of the details sub-module. This sub-module has many parts:
 
