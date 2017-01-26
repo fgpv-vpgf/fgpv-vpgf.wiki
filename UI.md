@@ -3,7 +3,7 @@ The UI module is where most of the viewers visible elements can be found. Use th
 | Submodule Names   |         |          |
 |-------------------|---------|----------|
 | [appbar](#appbar) | [basemap](#basemap) | [common](#common)   |
-| [details](#details)           | [export](#export)  | filters  |
+| [details](#details)           | [export](#export)  | [filters](#filters)  |
 | help              | loader  | mapnav   |
 | metadata          | panels  | settings |
 | sidenav           | toc     | toolbox  |
@@ -54,10 +54,24 @@ Some notable directives and services in this sub-module include:
 | details-record-esrifeature.directive.js | Renders a single identify result from an esri feature (and dynamic) layers |
 | layer-list-slider.directive.js | Handles the in/out sliding of the details panel. The panel slides open when either any point layer is focused or on mouseover. It closes when no point layers have focus, no mouseover, or the user clicked on a point layer. |
 
-You should not put any 
-
 # Export
 
 ![](http://i.imgur.com/AgwFx6Z.png)
 
 Allows the map to be exported in image format. This includes functionality for rendering the map, legend, scale bar, and north arrow. 
+
+# Filters
+
+![](http://i.imgur.com/ltusIlN.png)
+
+Also known as **DataTables**, this section is responsible for rendering the table data. This also includes:
+- Filtering by extent
+- Maximizing/minimizing the tables size
+- Printing the table
+- Exporting the table as a CSV file
+
+This is what the menu looks like:
+
+![](http://i.imgur.com/xPvmch3.png)
+
+The `filters-default.directive.js` file handles the creation of the DataTable instance. The `filters.service.js` file handles filtering by extent.
