@@ -2,7 +2,7 @@ The UI module is where most of the viewers visible elements can be found. Use th
 
 | Submodule Names   |         |          |
 |-------------------|---------|----------|
-| [appbar](#appbar) | basemap | common   |
+| [appbar](#appbar) | [basemap](#basemap) | [common](#common)   |
 | details           | export  | filters  |
 | help              | loader  | mapnav   |
 | metadata          | panels  | settings |
@@ -19,3 +19,20 @@ Contains the functionality of the top left navigation bar as shown above. This i
 - context aware secondary menu (second line only visible when legend is open)
 
 Only content that appears in either the main navigation bar or the secondary context aware bar should be added here.
+
+# Basemap
+![](http://i.imgur.com/aDgZQrm.png)
+
+The basemap selector panel can be accessed by clicking on the icon in the [appbar](#appbar) (only visible when the legend is open). 
+
+Code in this sub-module should remain focused on generating a list of available basemaps (from the config), tracking the currently selected basemap, rendering the slide out menu panel, and rendering individual basemap options and their descriptions. You should not put basemap switching logic in here, this belongs in the GEO module.
+
+# Common
+Home to any directive or service which can be used by other sub-modules for ui related purposes. In general, if some functionality is UI related and can be shared by more than one sub-module, it should go here. Below is a general list of some commonly used directives and services:
+
+| File Name         | Description |
+|-------------------|-----------|
+| truncate.directive.js | Shortens the contents to a set limit as defined by the `maxTextLength` property. If the maxTextLength is reached mid-word, the entire word is truncated instead.     |
+| morph.directive.js | Animates the given HTML element from one CSS class to another provided to the `rvMorph` attribute. The element is morphed by using GSAP animation library. |
+| dragula.directive.js| Used in the legend to handle drag-and-drop functionality|
+| stepper | Step implementation for forms (used in import service/file) based on the Material Design stepper component |
