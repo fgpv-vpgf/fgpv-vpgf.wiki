@@ -1,3 +1,5 @@
+This page is intended to help you assess the usefulness of this library for your project. It outlines our development goals, the libraries we use, and a brief introduction to the core components of the viewer itself. 
+
 ## Design Goals
 
 1. Accessible 
@@ -6,8 +8,8 @@
   - Mobile and tablet friendly design
 
 2. Customizable
-  - Config file lets you customize more aspects of the viewer
-  - Plugin support allows added functionality to be added without modifying project code
+  - Config file lets you customize most aspects of the viewer
+  - Plugin support allows functionality to be added without modifying project code
   - External API gives access to viewer data which can be used in plugins or on the host page
   - Easy to embed multiple maps in a page or have one take up the entire screen
 
@@ -15,6 +17,12 @@
   - Project [managed on GitHub](https://github.com/fgpv-vpgf/fgpv-vpgf)
   - External contributions are welcome
   - Easy to report issues and suggestions as well as search existing ones
+  - Ability to fork project and take it in your own direction
+
+4. Easy to use and setup
+  - Intuitive layout with context aware controls
+  - Touch support available for iOS, Android and others
+  - Include one JavaScript file on your page and copy/paste a few lines of code to get started
 
 ## Implementation
 
@@ -34,5 +42,7 @@
 - [SASS](http://sass-lang.com/)
 
 ### Putting it all together
+
+More on this later...
 
 ![](http://i.imgur.com/JmSPLym.png)
