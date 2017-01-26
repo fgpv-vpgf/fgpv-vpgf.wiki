@@ -10,11 +10,11 @@ Git / Contributing Pages
 Developer Guide
 * [[Architecture Overview]]
 * [[Modules]]
+  * [[UI]]
   * [[Common]]
   * [[Core]]
   * [[Geo]]
   * [[Layout]]
-  * [[UI]]
 * [[Plugins]]
   * [[Core Plugins]]
     * [[BackToCart]]
