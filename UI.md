@@ -4,7 +4,7 @@ The UI module is where most of the viewers visible elements can be found. Use th
 |-------------------|---------|----------|
 | [appbar](#appbar) | [basemap](#basemap) | [common](#common)   |
 | [details](#details)           | [export](#export)  | [filters](#filters)  |
-| help              | loader  | mapnav   |
+| [help](#help)              | loader  | mapnav   |
 | metadata          | panels  | settings |
 | sidenav           | toc     | toolbox  |
 | tooltip           |         |          |
@@ -75,3 +75,9 @@ This is what the menu looks like:
 ![](http://i.imgur.com/xPvmch3.png)
 
 The `filters-default.directive.js` file handles the creation of the DataTable instance. The `filters.service.js` file handles filtering by extent.
+
+# Help
+
+![](http://i.imgur.com/qknzZMB.png)
+
+Relates to anything in the help dialog popup including its display and search capabilities. Please note that there are remnants of an overlay help system that are not yet implemented. 
