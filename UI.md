@@ -3,7 +3,7 @@ The UI module is where most of the viewers visible elements can be found. Use th
 | Submodule Names   |         |          |
 |-------------------|---------|----------|
 | [appbar](#appbar) | [basemap](#basemap) | [common](#common)   |
-| details           | export  | filters  |
+| [details](#details)           | export  | filters  |
 | help              | loader  | mapnav   |
 | metadata          | panels  | settings |
 | sidenav           | toc     | toolbox  |
@@ -36,3 +36,18 @@ Home to any directive or service which can be used by other sub-modules for ui r
 | morph.directive.js | Animates the given HTML element from one CSS class to another provided to the `rvMorph` attribute. The element is morphed by using GSAP animation library. |
 | dragula.directive.js| Used in the legend to handle drag-and-drop functionality|
 | stepper | Step implementation for forms (used in import service/file) based on the Material Design stepper component |
+
+# Details
+
+![](http://i.imgur.com/RV3vYPU.png)
+
+Both the left details panel and the right datatable in the above screenshot are a part of the details sub-module. This sub-module has many parts:
+
+| File Name         | Description |
+|-------------------|-----------|
+| detail.service.js | Allows for the display of a popup box containing detailed information on a point, as well as logic for closing the details view panel|
+| details.directive.js | Handles the detail view logic including the selecting of a layer and its display |
+| details-content.directives.js | Responsible for displaying layer data |
+| details-header.directive.js | Handles the logic for closing and expanding/collapsing the datatable |
+| details-record-esrifeature.directive.js | renders a single identify result from an esri feature (and dynamic) layers |
+| layer-list-slider.directive.js | handles the in/out sliding of the details panel. The panel slides open when either any point layer is focused or on mouseover. It closes when no point layers have focus, no mouseover, or the user clicked on a point layer. |
