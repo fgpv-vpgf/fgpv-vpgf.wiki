@@ -9,6 +9,7 @@ Git / Contributing Pages
 
 Developer Guide
 * [[Architecture Overview]]
+* [[Modules]]
 * [[Plugins]]
   * [[Core Plugins]]
     * [[BackToCart]]
