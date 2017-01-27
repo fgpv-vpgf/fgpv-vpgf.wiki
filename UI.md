@@ -2,10 +2,10 @@ The UI module is where most of the viewers visible elements can be found. Use th
 
 | Submodule Names   |         |          |
 |-------------------|---------|----------|
-| [appbar](#appbar) | [basemap](#basemap) | [common](#common)   |
+| [appbar](#appbar) | [basemap](#basemap) | [common](#common) |
 | [details](#details)           | [export](#export)  | [filters](#filters)  |
-| [help](#help)              | loader  | mapnav   |
-| metadata          | panels  | settings |
+| [help](#help)              | [loader](#loader)  | [mapnav](#mapnav)|
+| [metadata](#metadata)          | panels  | settings |
 | sidenav           | toc     | toolbox  |
 | tooltip           |         |          |
 
@@ -18,7 +18,7 @@ Contains the functionality of the top left navigation bar as shown above. This i
 - basemap selector
 - context aware secondary menu (second line only visible when legend is open)
 
-Only content that appears in either the main navigation bar or the secondary context aware bar should be added here.
+Only content that appears in either the main navigation bar or the secondary context aware bar should be added here. The actual implementation of features that appear in the appbar (like basemaps or importing layers) should not go here, see their respective sections below.
 
 # Basemap
 ![](http://i.imgur.com/aDgZQrm.png)
@@ -81,3 +81,26 @@ The `filters-default.directive.js` file handles the creation of the DataTable in
 ![](http://i.imgur.com/qknzZMB.png)
 
 Relates to anything in the help dialog popup including its display and search capabilities. Please note that there are remnants of an overlay help system that are not yet implemented. 
+
+# Loader
+
+![](http://i.imgur.com/NyCgmE6.png)
+
+This includes importing a file or a service as implemented in `loader-file.directive.js` and `loader-service.directive.js` respectively.
+
+# Mapnav
+
+![](http://i.imgur.com/jC27FaZ.png)
+
+Found in the lower right corner of the map, these buttons perform actions to the map including zooming in/out, geolocation, re-centering map over Canada, and activating the help popup.
+
+`mapnav.service.js` defines these buttons including their icons and actions to perform when clicked. You should avoid implementation logic for button actions, deferring this task out to the appropriate directives and services in other modules.
+
+# Metadata
+
+![](http://i.imgur.com/uhyDeRl.png)
+
+Secondary panel to the right of the legend. Only available for layers with metadata support. Also includes the metadata popup panel:
+
+![](http://i.imgur.com/ucQTvpf.png)
+
