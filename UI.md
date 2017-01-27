@@ -6,7 +6,7 @@ The UI module is where most of the viewers visible elements can be found. Use th
 | [details](#details)           | [export](#export)  | [filters](#filters)  |
 | [help](#help)              | [loader](#loader)  | [mapnav](#mapnav)|
 | [metadata](#metadata)          | [panels](#panels)  | [settings](#settings) |
-| sidenav           | toc     | toolbox  |
+| [sidenav](#sidenav)           | toc     | toolbox  |
 | tooltip           |         |          |
 
 # Appbar
@@ -118,3 +118,11 @@ While this sub-module is not meant for any particular content implementation, it
 ![](http://i.imgur.com/CA4MYfh.png)
 
 `settings.directive.js` contains the logic of changing various layer settings such as opacity and bounding box visibility. This module should only define the various option types, deferring implementation to more specific modules. For example, this sub-module does not draw the bounding box, it merely calls the appropriate `geoService.setBboxState` method.
+
+Note that this section should not contain any viewer settings (as found in the left sliding panel). The next section covers this.
+
+# Sidenav
+
+![](http://i.imgur.com/ge1Hb16.png)
+
+![](http://i.imgur.com/CA4MYfh.png)
