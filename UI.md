@@ -5,7 +5,7 @@ The UI module is where most of the viewers visible elements can be found. Use th
 | [appbar](#appbar) | [basemap](#basemap) | [common](#common) |
 | [details](#details)           | [export](#export)  | [filters](#filters)  |
 | [help](#help)              | [loader](#loader)  | [mapnav](#mapnav)|
-| [metadata](#metadata)          | panels  | settings |
+| [metadata](#metadata)          | [panels](#panels)  | [settings](#settings) |
 | sidenav           | toc     | toolbox  |
 | tooltip           |         |          |
 
@@ -104,3 +104,17 @@ Secondary panel to the right of the legend. Only available for layers with metad
 
 ![](http://i.imgur.com/ucQTvpf.png)
 
+# Panels
+
+There are three panels in the viewer:
+- The 'main' panel which is used for the legend, layer details view, and import functionality
+- The 'side' panel which is used for settings and metadata
+- The 'filters' panel for the DataTable
+
+While this sub-module is not meant for any particular content implementation, it handles the panels headers like the close and expand buttons as well as their animations from open to close. 
+
+# Settings
+
+![](http://i.imgur.com/CA4MYfh.png)
+
+`settings.directive.js` contains the logic of changing various layer settings such as opacity and bounding box visibility. This module should only define the various option types, deferring implementation to more specific modules. For example, this sub-module does not draw the bounding box, it merely calls the appropriate `geoService.setBboxState` method.
