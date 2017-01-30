@@ -125,4 +125,5 @@ Note that this section should not contain any viewer settings (as found in the l
 
 ![](http://i.imgur.com/ge1Hb16.png)
 
-![](http://i.imgur.com/CA4MYfh.png)
+![](http://i.imgur.com/w3QGExb.png)
+
