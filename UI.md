@@ -127,3 +127,4 @@ Note that this section should not contain any viewer settings (as found in the l
 
 ![](http://i.imgur.com/w3QGExb.png)
 
+This is where you'll find various application settings such as the language selector, full screen toggle, export image, share link among others. This panel should not implement any of these features, it should instead link to the functionality better suited in a more specific module.
