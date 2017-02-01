@@ -6,8 +6,8 @@ The UI module is where most of the viewers visible elements can be found. Use th
 | [details](#details)           | [export](#export)  | [filters](#filters)  |
 | [help](#help)              | [loader](#loader)  | [mapnav](#mapnav)|
 | [metadata](#metadata)          | [panels](#panels)  | [settings](#settings) |
-| [sidenav](#sidenav)           | [toc](#toc)     | toolbox  |
-| tooltip           |         |          |
+| [sidenav](#sidenav)           | [toc](#toc)     | [toolbox](#toolbox)  |
+| [tooltip](#tooltip)           |         |          |
 
 # Appbar
 ![](http://i.imgur.com/rg3Yt0e.png)
@@ -143,3 +143,13 @@ Also known as "Table of Contents", "Legend", or more recently "Layers".
 | entry-symbology.directive.js | Handles the symbology stack including the opening and closing animations |
 | toc.directive.js | Mostly involved with the implementation of `Dragula`, a drag and drop library used for reordering layers and groups |
 | toc.service.js | Responsible for implementing most functionality such as toggling visibility, zooming to layer scale, and removing layers. |
+
+# Toolbox
+
+Not currently used and may be removed.
+
+# Tooltip
+
+![](http://i.imgur.com/yaj5BZC.png)
+
+Handles the creating and positioning of maptips, and anchors.
