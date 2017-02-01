@@ -1,4 +1,4 @@
-The common module has a mix of functionality that is used in various other modules. You should add generic functionality in this module if it could be used by 2 or more other modules.
+The common module has a mix of functionality that is used in various other modules. You should add **generic** functionality in this module if it could be used by 2 or more other modules.
 
 # formatters.filter.js
 
