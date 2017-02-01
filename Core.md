@@ -20,3 +20,25 @@ Runs early during viewer startup, this file is mostly responsible for binding th
 - apiBlock: Allows API calls to be exposed after map creation
 
 This file also initializes multi language support, and initializes RCS calls. 
+
+# debounce.service.js
+
+Used for time limiting the rate at which a function is executed. It is useful to limit, for example, the number of clicks made on an element where there is a heavy compute cost associated with each click. 
+
+# plugin.service.js
+
+Stores all currently registered plugins and manages a list of registered viewer components that which to be notified when a new plugin is registered. 
+
+# reload.service.js
+
+There are instances where the viewer needs to be completely reloaded:
+- A bookmark is provided
+- Change of projection
+- Language switch
+
+This service handles these requests and reloads the map.
+
+# translation.service.js
+
+This is a custom loader implementation of [angular translate](https://angular-translate.github.io/). It is designed to support translations being added at any time, such as during plugin registration.
+
