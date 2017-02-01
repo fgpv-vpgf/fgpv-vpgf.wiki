@@ -6,7 +6,7 @@ The UI module is where most of the viewers visible elements can be found. Use th
 | [details](#details)           | [export](#export)  | [filters](#filters)  |
 | [help](#help)              | [loader](#loader)  | [mapnav](#mapnav)|
 | [metadata](#metadata)          | [panels](#panels)  | [settings](#settings) |
-| [sidenav](#sidenav)           | toc     | toolbox  |
+| [sidenav](#sidenav)           | [toc](#toc)     | toolbox  |
 | tooltip           |         |          |
 
 # Appbar
@@ -128,3 +128,9 @@ Note that this section should not contain any viewer settings (as found in the l
 ![](http://i.imgur.com/w3QGExb.png)
 
 This is where you'll find various application settings such as the language selector, full screen toggle, export image, share link among others. This panel should not implement any of these features, it should instead link to the functionality better suited in a more specific module.
+
+# TOC
+
+Also known as "Table of Contents", "Legend", or more recently "Layers". 
+
+![](http://i.imgur.com/RVQTNnT.png)
