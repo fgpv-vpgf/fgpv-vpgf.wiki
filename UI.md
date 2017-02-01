@@ -13,17 +13,17 @@ The UI module is where most of the viewers visible elements can be found. Use th
 ![](http://i.imgur.com/rg3Yt0e.png)
 
 Contains the functionality of the top left navigation bar as shown above. This includes the functionality for displaying:
-- legend
-- left side menu
-- basemap selector
-- context aware secondary menu (second line only visible when legend is open)
+- Layer List
+- Left side menu
+- Basemap selector
+- Context aware secondary menu (second line only visible when layer list is open)
 
 Only content that appears in either the main navigation bar or the secondary context aware bar should be added here. The actual implementation of features that appear in the appbar (like basemaps or importing layers) should not go here, see their respective sections below.
 
 # Basemap
 ![](http://i.imgur.com/aDgZQrm.png)
 
-The basemap selector panel can be accessed by clicking on the icon in the [appbar](#appbar) (only visible when the legend is open). 
+The basemap selector panel can be accessed by clicking on the icon in the [appbar](#appbar) (only visible when the layer list is open). 
 
 Code in this sub-module should remain focused on generating a list of available basemaps (from the config), tracking the currently selected basemap, rendering the slide out menu panel, and rendering individual basemap options and their descriptions. You should not put basemap switching logic in here, this belongs in the GEO module.
 
@@ -34,7 +34,7 @@ Home to any directive or service which can be used by other sub-modules for ui r
 |-------------------|-----------|
 | truncate.directive.js | Shortens the contents to a set limit as defined by the `maxTextLength` property. If the maxTextLength is reached mid-word, the entire word is truncated instead.     |
 | morph.directive.js | Animates the given HTML element from one CSS class to another provided to the `rvMorph` attribute. The element is morphed by using GSAP animation library. |
-| dragula.directive.js| Used in the legend to handle drag-and-drop functionality|
+| dragula.directive.js| Used in the layer list to handle drag-and-drop functionality|
 | stepper | Step implementation for forms (used in import service/file) based on the Material Design stepper component |
 
 # Details
@@ -58,7 +58,7 @@ Some notable directives and services in this sub-module include:
 
 ![](http://i.imgur.com/AgwFx6Z.png)
 
-Allows the map to be exported in image format. This includes functionality for rendering the map, legend, scale bar, and north arrow. 
+Allows the map to be exported in image format. This includes functionality for rendering the map, layer list, scale bar, and north arrow. 
 
 # Filters
 
@@ -100,16 +100,16 @@ Found in the lower right corner of the map, these buttons perform actions to the
 
 ![](http://i.imgur.com/uhyDeRl.png)
 
-Secondary panel to the right of the legend. Only available for layers with metadata support. Also includes the metadata popup panel:
+Secondary panel to the right of the layer list. Only available for layers with metadata support. Also includes the metadata popup panel:
 
 ![](http://i.imgur.com/ucQTvpf.png)
 
 # Panels
 
 There are three panels in the viewer:
-- The 'main' panel which is used for the legend, layer details view, and import functionality
-- The 'side' panel which is used for settings and metadata
-- The 'filters' panel for the DataTable
+- 'main' panel which is used for the layer list, layer details view, and import functionality
+- 'side' panel which is used for settings and metadata
+- 'filters' panel for the DataTable
 
 While this sub-module is not meant for any particular content implementation, it handles the panels headers like the close and expand buttons as well as their animations from open to close. 
 
@@ -131,7 +131,7 @@ This is where you'll find various application settings such as the language sele
 
 # TOC
 
-Also known as "Table of Contents", "Legend", or more recently "Layers". 
+Also known as "Table of Contents", "Legend", or more recently "Layer List". 
 
 ![](http://i.imgur.com/RVQTNnT.png)
 
