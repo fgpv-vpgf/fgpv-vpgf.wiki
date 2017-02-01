@@ -134,3 +134,12 @@ This is where you'll find various application settings such as the language sele
 Also known as "Table of Contents", "Legend", or more recently "Layers". 
 
 ![](http://i.imgur.com/RVQTNnT.png)
+
+| File Name         | Description |
+|-------------------|-----------|
+| entry.directive.js | Handles the rendering of the individual layers or groupings. This directive uses either the `layer-entry.html`, `group-entry.html`, or `placeholder-entry.html` templates depending on it's type. |
+| entry-control.directive.js | Each layer has menu options accessible via the triple ellipses. These options are defined here. |
+| entry-flag.directive.js | Each layer can have zero or more flags giving visual cues as to the state of the layer. These can include if a layer is hidden or out of scale with the map. |
+| entry-symbology.directive.js | Handles the symbology stack including the opening and closing animations |
+| toc.directive.js | Mostly involved with the implementation of `Dragula`, a drag and drop library used for reordering layers and groups |
+| toc.service.js | Responsible for implementing most functionality such as toggling visibility, zooming to layer scale, and removing layers. |
