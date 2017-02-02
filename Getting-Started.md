@@ -1,32 +1,56 @@
-# fgpv-vpgf
+This section will help you run a local version of the viewer; useful for contributing to this project! 
 
-[![Join the chat at https://gitter.im/fgpv-vpgf/fgpv-vpgf](https://img.shields.io/badge/GITTER-join%20chat-green.svg?style=flat-square)](https://gitter.im/fgpv-vpgf/fgpv-vpgf?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+## Tools we use
 
-[![Issue Stats](http://www.issuestats.com/github/fgpv-vpgf/fgpv-vpgf/badge/issue?style=flat-square)](http://www.issuestats.com/github/fgpv-vpgf/fgpv-vpgf)<br />
-[![PR Stats](http://www.issuestats.com/github/fgpv-vpgf/fgpv-vpgf/badge/pr?style=flat-square)](http://www.issuestats.com/github/fgpv-vpgf/fgpv-vpgf)
+Below is a list of the software you'll need to download and install before continuing:
 
-[![Code Climate](https://codeclimate.com/github/fgpv-vpgf/fgpv-vpgf/badges/gpa.svg)](https://codeclimate.com/github/fgpv-vpgf/fgpv-vpgf)<br />
-[![Issue Count](https://codeclimate.com/github/fgpv-vpgf/fgpv-vpgf/badges/issue_count.svg)](https://codeclimate.com/github/fgpv-vpgf/fgpv-vpgf)
+- A source code editor. We use [Visual Studio Code](https://code.visualstudio.com/), but feel free to use one you're most comfortable with.
+- [Git](https://git-scm.com/downloads)
 
-[![Dependency Status](https://david-dm.org/fgpv-vpgf/fgpv-vpgf.svg?style=flat-square)](https://david-dm.org/fgpv-vpgf/fgpv-vpgf)<br />
-[![devDependency Status](https://david-dm.org/fgpv-vpgf/fgpv-vpgf/dev-status.svg?style=flat-square)](https://david-dm.org/fgpv-vpgf/fgpv-vpgf#info=devDependencies)
+  > A version control system (VCS) for tracking changes in computer files and coordinating work on those files among multiple people.
 
-Federal Geospatial Platform Visualiser / Visualisateur pour la Plateforme géospatiale fédérale
+- [Node.js](https://nodejs.org/en/) 
+  
+  > Node.js® is a JavaScript runtime built on Chrome's V8 JavaScript engine. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient. Node.js' package ecosystem, npm, is the largest ecosystem of open source libraries in the world.
 
-## Getting Started
+## Github and Fork
 
-### Requirements:
+Now that you've got all the required software installed, you'll want to make an account on github.com (if you haven't already done so). Once signed in, fork this project so you have your own copy. 
 
-- [NodeJS](https://nodejs.org/)
-- [Bower](http://bower.io/) `npm install -g bower`
-- [Gulp](http://gulpjs.com/) `npm install -g gulp`
+## Setting up the environment
 
-### Running a local build:
+Next we'll install some node.js packages, clone your forked copy of this project, and get it ready to be run locally on your machine.
 
-0. Clone repo
-0. Switch to `develop` branch for latest features (not guaranteed to be stable); `master` for stable, released code.
-0. Run `npm install` to install dependencies
-0. Run `gulp serve` to build and launch a dev server
+1. First, open git bash, or a command terminal where git is installed
+2. Change your current working directory to one where you'd like to store this project
+3. Run the following commands:
+  - `npm install -g bower`
+  - `npm install -g gulp`
+  - `git clone git@github.com:(YOUR GITHUB USERNAME)/fgpv-vpgf.git`
+  - `git remote add upstream https://github.com/fgpv-vpgf/fgpv-vpgf.git`
+  - `git fetch --all`
+  - `git checkout develop`
+  - `npm install`
+ 
+## Demonstration
+
+
+## Useful Commands
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### Contributing:
 
