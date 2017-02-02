@@ -8,8 +8,8 @@ Git / Contributing Pages
 
 Developer Guide
 * [[Getting Started]]
+* [[Contributing Guide: Your workflow with Git]]
 * [[Architecture Overview]]
-* [[Workflow & Git]]
 * [[Modules]]
   * [[UI]]
   * [[Common]]
