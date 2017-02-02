@@ -32,13 +32,24 @@ Next we'll install some node.js packages, clone your forked copy of this project
   - `git checkout develop`
   - `npm install`
  
-## Demonstration
+## Running a local copy
+
+Using the command `gulp serve`, you can now open your preferred browser and navigate to `http://localhost:6001/build/samples/index-one.html`. You should see the viewer loading on your screen.
+
+Take a moment to browse the `http://localhost:6001/build/samples/` folder. There are a few different pages you can load and test. `index-fgp-en.html` is an embedded map with no layers by default. Also look at the `.json` config files to start understanding the various options available for customizing the map.
 
 
 ## Useful Commands
 
-
-
+|Command|Description|
+|---------|----------|
+|`gulp serve`|Runs a local server|
+|`gulp serve --guts`| Runs the local server without running jshint |
+|`gulp test`| Runs unit tests and jshint |
+|`gulp clean`| Removes all files from build folder |
+|`gulp dist`| Generates tgz and zip files for distribution |
+|`gulp sass`|Compile sass files to CSS, add vendor prefixes, and copy to the temp folder.|
+|`gulp clean-sass`|Remove all styles from the temp folder.|
 
 
 
@@ -79,67 +90,3 @@ Here's a visualization of the process:
 
 
 For a more detailed article on rebase workflow, check out [this tutorial](https://www.atlassian.com/git/tutorials/merging-vs-rebasing/conceptual-overview).
-
-## Gulp Tasks
-
-### Most Important Commands
-
-- `gulp clean`
-
-    Remove all files from the build and temp folders.
-
-- `gulp test`
-
-    Runs all unit tests using karma runner, jasmine, and sinon with phantomjs. Depends on vet task, for code analysis. Can specify additional browser to run tests in karma.config.js.
-
-- `gulp serve:dev`
-
-    Serves the development code. The goal of building for development is to do it as fast as possible, to keep development moving efficiently. This task vet JS code and serves all code from the source folders and compiles SASS to CSS in a temp folder. Reload on file change.
-
-- `gulp dist`
-
-    Generate tgz and zip files for distribution [zip, tgz]
-
-
-###Other Commands
-#### Code Analysis
-
-- `gulp vet`
-
-    Performs static code analysis on all javascript files. Runs jshint and jscs.
-
-- `gulp vet --verbose`
-
-    Displays all files affected and extended information about the code analysis.
-
-- `gulp plato`
-
-    Performs code analysis using plato on all javascript files. Plato generates a report in the reports folder.
-
-#### Testing
-
-- `gulp test --coverage`
-
-    Additionally generates a test coverage report.
-
-- `gulp test:auto`
-
-    Runs a watch to run all unit tests.
-
-#### Cleaning Up
-
-- `gulp clean-sass`
-
-    Remove all styles from the temp folder.
-
-#### Styles
-
-- `gulp sass`
-
-    Compile sass files to CSS, add vendor prefixes, and copy to the temp folder.
-
-#### Serving Development Code
-
-- `gulp serve:dev --test`
-
-    Runs unit tests on file change as well.
