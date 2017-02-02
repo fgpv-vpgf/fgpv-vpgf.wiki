@@ -41,8 +41,8 @@ This page is intended to help you assess the usefulness of this library for your
 - [Gulp.js](http://gulpjs.com/)
 - [SASS](http://sass-lang.com/)
 
-### Putting it all together
-
-More on this later...
+## Putting it all together
 
 ![](http://i.imgur.com/JmSPLym.png)
+
+This is only an overview, you should also read the [[Modules]] page for a more detailed look into each component.
