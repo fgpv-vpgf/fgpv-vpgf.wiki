@@ -8,5 +8,8 @@ Exposes the `geoApi` interface on `geoService.gapi` once it has been loaded (ext
 
 Wraps all calls to GeoAPI and also tracks the state of anything map related (ex: layers, filters, extent history).
 
-# geo-search.service.js
+## geo-search.service.js
 
+Implements the geosearch functionality. It consumes five external geogratis services; provinces, concise, suggest, locate, and geonames.
+
+## identify.service.js
