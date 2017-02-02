@@ -19,7 +19,7 @@ We usually rebase on top of our develop branch using `git rebase upstream/develo
 ## Workflow Example - Making a new branch
 Let's start from the beginning. You found a nasty bug in `src/app/bootstrap.js` and know how to fix it. The first thing we should do is open git bash and change our working directory to our local copy of the project as explained in the [[Getting Started]] guide. 
 
-All branches we create should be based off the `develop` branch. Since this branch updates frequently, we can avoid rebase hell if we update `develop` first.
+All branches we create should be based off the `develop` branch. This isn't entirely true, but for this guide it is. See our [[Branching Strategy]] guide for a more detailed lesson. Since the `develop` branch updates frequently, we can avoid rebase trouble if we update `develop` first.
 
 ```sh
 git checkout develop
