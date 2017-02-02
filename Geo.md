@@ -1,0 +1,1 @@
+The Geo module contains all map specific functionality, either implemented in this module, or exposed through GeoAPI.
