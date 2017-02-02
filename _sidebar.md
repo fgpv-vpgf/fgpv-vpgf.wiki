@@ -1,8 +1,5 @@
 ### Navigation
 
-Git / Contributing Pages
-* [[Framework and libraries]]
-
 Developer Guide
 * [[Getting Started]]
 * [[Contributing Guide]]
