@@ -9,6 +9,7 @@ Git / Contributing Pages
 Developer Guide
 * [[Getting Started]]
 * [[Architecture Overview]]
+* [[Workflow & Git]]
 * [[Modules]]
   * [[UI]]
   * [[Common]]
