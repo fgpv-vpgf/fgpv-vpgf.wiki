@@ -4,7 +4,6 @@ Git / Contributing Pages
 * [[Branching Strategy]]
 * [[Framework and libraries]]
 * [[FGPV-VPGF and GIT]]
-* [[Rebase Workflow]]
 
 Developer Guide
 * [[Getting Started]]
