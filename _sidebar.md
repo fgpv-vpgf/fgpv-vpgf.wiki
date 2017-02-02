@@ -1,6 +1,5 @@
-### Navigation
+### Developer Guide
 
-Developer Guide
 * [[Getting Started]]
 * [[Contributing Guide]]
   * [[Branching Strategy]]
