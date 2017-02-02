@@ -1,13 +1,12 @@
 ### Navigation
 
 Git / Contributing Pages
-* [[Branching Strategy]]
 * [[Framework and libraries]]
-* [[FGPV-VPGF and GIT]]
 
 Developer Guide
 * [[Getting Started]]
 * [[Contributing Guide]]
+  * [[Branching Strategy]]
 * [[Architecture Overview]]
 * [[Modules]]
   * [[UI]]
