@@ -1,10 +1,13 @@
-#### Developer Guide
+## Developer Guide
 [[Getting Started]]<br/>
 [[Contributing Guide]]<br/>
 [[Branching Strategy]]<br/>
-[[Architecture Overview]]<br/>
 
-[[Application Startup Flow]]
+[[Architecture Overview]]<br/>
+[[Application Startup Flow]]<br/>
+
+
+
 
 <details>
 <summary>[[Modules]]</summary><p>
