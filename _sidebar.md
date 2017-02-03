@@ -1,5 +1,4 @@
 #### Developer Guide
-[[Getting Started]]<br/>
 [[Contributing Guide]]<br/>
 [[Branching Strategy]]<br/>
 [[Architecture Overview]]<br/>
