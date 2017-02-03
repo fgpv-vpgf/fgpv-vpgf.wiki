@@ -7,6 +7,8 @@ For a more granular look into the components that make up the UI, please see our
 - Know the different between a directive and a service
 - Understanding two way data binding
 - How to use its templating system
+- Solid knowledge of Promises and the `$q` service (stay away from deferred!)
+- How `$timeout` can solve many problems but should always be avoided
 
 Have a look at the [tutorial](https://docs.angularjs.org/tutorial/index) if you're just getting started with this library.
 
