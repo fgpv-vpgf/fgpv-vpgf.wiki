@@ -12,14 +12,16 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Geo]]<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Layout]]<br/>
 </p></details>
-  * [[Application Startup Flow]]
-  * [[Plugins]]
+<details>
+<summary>[[Plugins]]</summary><p>
   * [[Core Plugins]]
     * [[BackToCart]]
   * [[Base Plugins]]
     * [[BasePlugin]]
     * [[MenuItem]]
   * [[External Plugins]]
+</p></details>
+  * [[Application Startup Flow]]
   * [[Meta Documentation|Meta-Documentation]]
   * [API Doc Site](https://fgpv-vpgf.github.io/#/)
   * [[Tests]]
