@@ -1,32 +1,29 @@
-**TODO** this needs to be verified by someone smarterer than James Rae
+This page describes the general startup procedure of the viewer, including a basic introduction to the startup files and their order of execution. 
 
-**TODO** this needs to be updated to reflect changes in [Pull Request 530](https://github.com/fgpv-vpgf/fgpv-vpgf/pull/530)
+To load the viewer on a webpage, two things must be present on the host page:
+- A script tag which loads `bootstrap.js`
+- One or more HTML elements having the class `fgpv`
 
-# app-seed
+### bootstrap.js
 
-* Walks through html document, looking for tags containing the map directive
-* Instantiates each found tag
-	
-# global-registry
+The goal of `bootstrap.js` is to make including the viewer on a host page simple. It takes care of several important steps including:
+- Initializing the external API as `RV`
+- Proxying the map API until it is loaded
+- Injecting the `jQuery` and `datatables` libraries
+- Injecting our compressed and minified `core.js` script and `main.css` stylesheet
+- Browser detection (for IE polyfills, and touch support for some mobile browsers)
+- Store all elements having class `fgpv` in an array `RV._nodes`
 
-* Creates `window.RV` registry to store stuff that is available for all applications
-* Adds in values to that registry (currenlty, consists of esri api url and geoApi loader promise)
-* Planned additions:
-    * language toggle function
-    * url pass-in mechanism
-    * registry of application instances
-	
-# global-registry.service
+There are two other important startup files worth mentioning; `global-registry.js` and `app-seed.js`. These two files are merged inside the `core.js` file during the build process.
 
-* maps `window.RV` to angular service `globalRegistry`, which other angular things can easily access
+### global-registry.js
 
-# config.service
+This file serves two purposes:
+- Initialize geoapi and store it on `RV.gapi`
+- Define [[Base Plugins]]
 
-* Parses [[Custom Attributes]] from application HTML tag and applies values to the app.  Includes any RCS calls for additional configuration
-	
-# injector
+### app-seed.js
 
-* injects scripts into the host webpage
-    * style sheets
-    * fonts
-    * `core.js`  <-- this is concatenated dump of all our source javascript, created by the build process.  does not exist in src folder
+This file is the last to be run inside `core.js`, it bootstraps an angular instance for each viewer on the page. We saw `bootstrap.js` store these viewers on `RV._nodes`, so now we simply inject the `<rv-shell>` element in each node which starts up the application. 
+
+Note that `<rv-shell>` is an angular element directive. To see what code is initially loaded inside the viewer have a look inside `scr/app/layout/shell.directive.js`.
