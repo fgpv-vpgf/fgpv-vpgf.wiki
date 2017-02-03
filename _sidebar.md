@@ -13,7 +13,6 @@
 * [[Geo]]
 * [[Layout]]
 </p></details>
-
   * [[Application Startup Flow]]
   * [[Plugins]]
   * [[Core Plugins]]
