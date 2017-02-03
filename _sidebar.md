@@ -4,6 +4,7 @@
 [[Branching Strategy]]<br/>
 
 [[Architecture Overview]]<br/>
+[[UI Overview & Terminology]]<br/>
 [[Application Startup Flow]]<br/>
 
 
