@@ -4,12 +4,15 @@
 * [[Contributing Guide]]
   * [[Branching Strategy]]
 * [[Architecture Overview]]
-* [[Modules]]
-  * [[UI]]
-  * [[Common]]
-  * [[Core]]
-  * [[Geo]]
-  * [[Layout]]
+
+<details>
+<summary>[[Modules]]</summary><p>
+* [[UI]]
+* [[Common]]
+* [[Core]]
+* [[Geo]]
+* [[Layout]]
+</p></details>
 * [[Application Startup Flow]]
 * [[Plugins]]
   * [[Core Plugins]]
