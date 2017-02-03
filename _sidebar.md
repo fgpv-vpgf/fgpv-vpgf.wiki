@@ -2,16 +2,11 @@
 [[Getting Started]]<br/>
 [[Contributing Guide]]<br/>
 [[Branching Strategy]]<br/>
-[[Architecture Overview]]<br/>
+[[Architecture Overview]]
 
 ***
-
-
 [[Application Startup Flow]]
-
-
 ***
-
 
 <details>
 <summary>[[Modules]]</summary><p>
