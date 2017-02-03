@@ -1,17 +1,16 @@
 #### Developer Guide
-
-* [[Getting Started]]
-* [[Contributing Guide]]
-  * [[Branching Strategy]]
-* [[Architecture Overview]]
+[[Getting Started]]<br/>
+[[Contributing Guide]]<br/>
+[[Branching Strategy]]<br/>
+[[Architecture Overview]]<br/>
 
 <details>
 <summary>[[Modules]]</summary><p>
-* [[UI]]
-* [[Common]]
-* [[Core]]
-* [[Geo]]
-* [[Layout]]
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[UI]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Common]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Core]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Geo]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Layout]]<br/>
 </p></details>
   * [[Application Startup Flow]]
   * [[Plugins]]
