@@ -4,6 +4,15 @@
 [[Branching Strategy]]<br/>
 [[Architecture Overview]]<br/>
 
+***
+
+
+[[Application Startup Flow]]
+
+
+***
+
+
 <details>
 <summary>[[Modules]]</summary><p>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[UI]]<br/>
@@ -21,7 +30,6 @@
     * [[MenuItem]]
   * [[External Plugins]]
 </p></details>
-  * [[Application Startup Flow]]
   * [[Meta Documentation|Meta-Documentation]]
   * [API Doc Site](https://fgpv-vpgf.github.io/#/)
   * [[Tests]]
