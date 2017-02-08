@@ -1,1 +1,1 @@
-Wiki
+The wiki is moving to JSDoc's. This page will be updated once complete.
