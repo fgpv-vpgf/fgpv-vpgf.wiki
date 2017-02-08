@@ -1,32 +1,5 @@
 ## Developer Guide
-[[Getting Started]]<br/>
-[[Contributing Guide]]<br/>
-[[Branching Strategy]]<br/>
 
-[[Architecture Overview]]<br/>
-[[UI Overview & Terminology]]<br/>
-[[Application Startup Flow]]<br/>
-
-
-
-
-<details>
-<summary>[[Modules]]</summary><p>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[UI]]<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Common]]<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Core]]<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Geo]]<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Layout]]<br/>
-</p></details>
-<details>
-<summary>[[Plugins]]</summary><p>
-  * [[Core Plugins]]
-    * [[BackToCart]]
-  * [[Base Plugins]]
-    * [[BasePlugin]]
-    * [[MenuItem]]
-  * [[External Plugins]]
-</p></details>
   * [[Meta Documentation|Meta-Documentation]]
   * [API Doc Site](https://fgpv-vpgf.github.io/#/)
   * [[Tests]]
