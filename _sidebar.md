@@ -7,7 +7,6 @@
     * [[Geo Tier|Geo Tier Architecture]]
       * [[Map Identify]]
     * [[Globals|Globals Architecture]]
-    * [[Custom Attributes]]
     * [[Config Schema]]
     * [[Bookmark Formats]]
     * [[External API|Plugins-and-External-API]]
