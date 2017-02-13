@@ -1,23 +1,12 @@
-## Developer Guide
+## Links
 
-  * [[Meta Documentation|Meta-Documentation]]
   * [API Doc Site](https://fgpv-vpgf.github.io/#/)
-  * [[Tests]]
   * Project Architecture
-    * [[Geo Tier|Geo Tier Architecture]]
-      * [[Map Identify]]
-    * [[Globals|Globals Architecture]]
-    * [[Config Schema]]
-    * [[Bookmark Formats]]
     * [[External API|Plugins-and-External-API]]
       * [[Clip-Zip-Ship Plugin]]
   * [geoApi Developer Guide](https://github.com/fgpv-vpgf/geoApi/wiki/Developer-Guide)
-  * [[Refreshing the geoApi Library]]
-  * [[Weekly Repo Publication Steps]]
 
 Design Docs
-* [[Bookmarking & URL Passing]]
-* [[Focus Management]]
 * [[Refactoring]]
 
 Other
