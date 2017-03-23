@@ -31,7 +31,6 @@ WMS Custom Parsing
 
 External Datagrid
 
-Widgets
 
 ## API Calls
 
