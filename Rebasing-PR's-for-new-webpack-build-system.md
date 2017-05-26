@@ -65,7 +65,8 @@ Run `npm install --save dependency-name` as usual. Then import the dependency li
 - respective file that is calling the package 
 
 > importing a module in multiple files does not duplicate the module, so build size is not affected. 
-> Bonus points: only import the package export functions you are using. i.e. `import { add, subtract } from 'math';
-> Webpack will only include the functions you import reducing build size.
+
+> Bonus points: only import the package export functions you are using. i.e. `import { add, subtract } from 'math';`
+Webpack will only include the functions you import reducing build size.
 
 Tests and eslint will be added in the coming days/weeks.
