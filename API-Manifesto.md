@@ -44,11 +44,10 @@ newLayer
     .setIcon('myImage.png')
     .setOpacity('25')
     .visibilityGroup('myGroup')
-    .on('loaded', () => newLayer.element.prependTo("#my visibility group")) // I don't want it at the bottom of the visibility group (default)
     .map(myMap);
 
-// or I don't want to show it at all, instead show a cat picture
-newLayer.on('loaded', () => ("#my visibility group").append('<img src="cat.png" />'))
+// I don't want to show it at all, instead show a cat picture
+RV.map.on('layer_added', ("#my visibility group").append('<img src="cat.png" />'));
 ```
 
 ### Anchor points
