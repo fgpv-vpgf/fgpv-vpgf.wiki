@@ -1,8 +1,27 @@
 This document outlines the future plans for our external API. It is a work in progress, nothing in this document is considered final.
 
+### Startup flow
+
+The API will be available anytime after the `rv-main.js` file is loaded. Generally your custom code would go inside an initializing function such as:
+
+```js
+RV.onReady(function() {
+    heyNow();
+    // more code here...
+});
+
+function heyNow() {
+    window.alert('Hey now');
+}
+```
+
 ### No More Plugins
 
 Plugins as we know them now will cease to exist. Plugins can certainly simplify the process of customizing certain aspects of the viewer while at the same time limiting how users modify their viewer. Without plugins we are only left with building a full featured API - and we leave the user to make the necessary modifications to the HTML and CSS as they see fit. 
+
+Of course the API will in some cases generate the needed HTML. When adding a layer through the API, a layer will be placed in the legend. If the user wants to further modify it they can select it, append, amend, or delete it entirely and insert some other HTML snippet in its place using jQuery.
+
+> This may not be feasible in some cases, we need to see how this interacts with angular bindings. Though I'm sure no one expects to retain angular bindings and functionality when fully replacing a default layer DOM element with your own.
 
 The idea of a plugin can then be interpreted as simply some user structured piece of code that uses our API and/or modifies the viewers HTML/CSS. Likely some features of the viewer will be moved out of our code base and made into a plugin as a way of speeding up the map and decreasing build sizes for those that don't need those features.
 
