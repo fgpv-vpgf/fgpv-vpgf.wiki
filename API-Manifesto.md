@@ -38,10 +38,10 @@ RV.map.on('center_changed', (lat, lng) => window.alert('You changed the map cent
 Different areas of the viewer will be in different classes that the user must instantiate. The `map` class would handle tasks such as panning, zooming, identifies, etc whereas a `layer` class would be for managing a specific layer - settings, map icon, legend etc. For example:
 
 ```js
-const myMap = new RV.map();
+const myMap = new RV.map(document.getElementById('map'), {zoom: 2});
 const newLayer = new RV.layer();
 newLayer
-    .setIcon('myImage.png')
+    .setIcon('myImage.png') // perhaps this is classed
     .setOpacity('25')
     .visibilityGroup('myGroup')
     .map(myMap);
@@ -58,5 +58,17 @@ To make it easier for users to find important DOM positions, they can use define
 $.RV('map_nav').append('<my html here>');
 ```
 
+### API Class List
 
+Spit-balling some classes from Google API:
+
+- LatLng
+- Marker
+- MarkerClusterer
+- InfoWindow 
+- Shapes
+- Symbols
+- GroundOverlay
+- Polygon
+- HeatmapLayer
 
