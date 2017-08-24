@@ -10,6 +10,10 @@ The idea of a plugin can then be interpreted as simply some user structured piec
 
 There will be well defined events a user can act upon. When the viewer is loaded, or a layer is added are a few examples of event triggers.
 
+```js
+RV.map.on('center_changed', (lat, lng) => window.alert('You changed the map center!'));
+```
+
 ### Class Based
 
 Different areas of the viewer will be in different classes that the user must instantiate. The `map` class would handle tasks such as panning, zooming, identifies, etc whereas a `layer` class would be for managing a specific layer - settings, map icon, legend etc. For example:
@@ -21,12 +25,20 @@ newLayer
     .setIcon('myImage.png')
     .setOpacity('25')
     .visibilityGroup('myGroup')
+    .on('loaded', () => newLayer.element.prependTo("#my visibility group")) // I don't want it at the bottom of the visibility group (default)
     .map(myMap);
 
-// I don't want it at the bottom of the visibility group
-newLayer.element.prependTo("#my visibility group");
-
 // or I don't want to show it at all, instead show a cat picture
-newLayer.element.remove();
+newLayer.on('loaded', () => ("#my visibility group").append('<img src="cat.png" />'))
 ```
+
+### Anchor points
+
+To make it easier for users to find important DOM positions, they can use defined selectors as a starting point. So, for example, adding a map navigation button might go something like this:
+
+```js
+$.RV('map_nav').append('<my html here>');
+```
+
+
 
