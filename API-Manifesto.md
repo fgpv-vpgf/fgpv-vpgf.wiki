@@ -72,3 +72,9 @@ Spit-balling some classes from Google API:
 - Polygon
 - HeatmapLayer
 
+### Food For Thought
+
+- Should the API overlap some/all of the config options? What criteria is used to determine this?
+- We need to render some HTML for the user, like displaying an API added layer on the map. What about the legend entry? 
+- Would angular bindings work when the user moves/changes some viewer generated HTML?
+
