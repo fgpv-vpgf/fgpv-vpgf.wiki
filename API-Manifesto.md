@@ -15,19 +15,21 @@ function heyNow() {
 }
 ```
 
-### No More Plugins
+### No More Plugins, Hello Extentions
 
 Plugins as we know them now will cease to exist. Plugins can certainly simplify the process of customizing certain aspects of the viewer while at the same time limiting how users modify their viewer. Without plugins we are only left with building a full featured API - and we leave the user to make the necessary modifications to the HTML and CSS as they see fit. 
 
-Of course the API will in some cases generate the needed HTML. When adding a layer through the API, a layer will be placed in the legend. If the user wants to further modify it they can select it, append, amend, or delete it entirely and insert some other HTML snippet in its place using jQuery.
+Of course the API will in some cases generate the needed HTML. When adding a layer through the API, a layer will be placed in the legend (or will it??). If the user wants to further modify it they can select it, append, amend, or delete it entirely and insert some other HTML snippet in its place using jQuery.
 
 > This may not be feasible in some cases, we need to see how this interacts with angular bindings. Though I'm sure no one expects to retain angular bindings and functionality when fully replacing a default layer DOM element with your own.
 
-The idea of a plugin can then be interpreted as simply some user structured piece of code that uses our API and/or modifies the viewers HTML/CSS. Likely some features of the viewer will be moved out of our code base and made into a plugin as a way of speeding up the map and decreasing build sizes for those that don't need those features.
+The idea of a plugin can then be renamed to an `extention` - simply some user structured piece of code that uses our API and/or modifies the viewers HTML/CSS. Likely some features of the viewer will be moved out of our core code base and made into an `extension` as a way of speeding up the map and decreasing build sizes for those that don't need those features.
 
 ### Event Based => No Promises
 
-There will be well defined events a user can act upon. When the viewer is loaded, or a layer is added are a few examples of event triggers.
+There will be well defined events a user can act upon. When the viewer is loaded, or a layer is added are a few examples of event triggers. 
+
+Plugins may be able to prevent some events from bubbling up an event chain - for example when a user clicks on the map, a plugin may be able to prevent this click from proceeding in order to disable an identify.
 
 ```js
 RV.map.on('center_changed', (lat, lng) => window.alert('You changed the map center!'));
@@ -47,7 +49,7 @@ newLayer
     .map(myMap);
 
 // I don't want to show it at all, instead show a cat picture
-RV.map.on('layer_added', ("#my visibility group").append('<img src="cat.png" />'));
+RV.map.on('layer_added', layer => ("#layer.id").html('<img src="cat.png" />'));
 ```
 
 ### Anchor points
@@ -57,24 +59,4 @@ To make it easier for users to find important DOM positions, they can use define
 ```js
 $.RV('map_nav').append('<my html here>');
 ```
-
-### API Class List
-
-Spit-balling some classes from Google API:
-
-- LatLng
-- Marker
-- MarkerClusterer
-- InfoWindow 
-- Shapes
-- Symbols
-- GroundOverlay
-- Polygon
-- HeatmapLayer
-
-### Food For Thought
-
-- Should the API overlap some/all of the config options? What criteria is used to determine this?
-- We need to render some HTML for the user, like displaying an API added layer on the map. What about the legend entry? 
-- Would angular bindings work when the user moves/changes some viewer generated HTML?
 
