@@ -1,3 +1,5 @@
+Draft API documentation: https://milesap.github.io/modules/_index_d_.rv.html
+
 This document outlines the future plans for our external API. It is a work in progress, nothing in this document is considered final.
 
 ### Startup flow
