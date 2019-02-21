@@ -5,8 +5,5 @@
     * [[Clip-Zip-Ship Plugin]]
   * [geoApi Developer Guide](https://github.com/fgpv-vpgf/geoApi/wiki/Developer-Guide)
 
-Design Docs
-* [[Refactoring]]
-
 Other
 * T & C of Use: [[English license|License_en]] | [[French license|License_fr]]
